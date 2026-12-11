@@ -1,0 +1,195 @@
+<Esotericas><List>
+
+	<Esoterica Name="技能1669728227五噩三十六饮">
+		<DisplayName>五噩三十六饮</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>一种十分有名的邪术,可吸食生人魂魄以提高自身寿元.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]+1000寿元[/color][/size]</EffectDesc>
+		<Modifier>效果1669728227五噩三十六饮</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728262黑尸九诀">
+		<DisplayName>黑尸九诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>密藏炼尸大法,大成之时,肉身化作黑尸,水火不侵,更不会被冷热所扰.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]水火不侵,冷热不惧![/color][/size]</EffectDesc>
+		<Modifier>效果1669728262黑尸九诀</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728052黄坟秘符">
+		<DisplayName>黄坟秘符</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>由赶尸符改进而来的秘符,必须以黑尸邪经才能驱动,借由符力镇守己命,驱使僵身,专门用来解决活炼己身带来的寿元与行动问题.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Tu</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]+50年寿元\n+50%移动速度\n+20%黑尸邪经功法匹配度.[/color][/size]</EffectDesc>
+		<Modifier>效果1669728052黄坟秘符</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728170血饲法">
+		<DisplayName>血饲法</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>以处子精血养尸,可开灵智.此乃是以养尸法养己活尸之身的邪术,可提高肉身灵性,但也有己身又开第二智,反噬其主,鸠占鹊巢的风险.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]+3000灵气最大值.[/color][/size]</EffectDesc>
+		<Modifier>效果1669728170血饲法</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728285乱坟葬己">
+		<DisplayName>乱坟葬己</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>掘老尸之棺,活葬己身,可屏蔽天机,扼藏邪象,乃避劫躲卦之奇术.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]-25道行\n推迟天劫6000秒.[/color][/size]</EffectDesc>
+		<Modifier>效果1669728285乱坟葬己</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728307尸夜行">
+		<DisplayName>尸夜行</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>黑尸邪经中记载的一种御器秘术,施展时法宝宛如行尸走肉,缓慢诡异,蕴藏着尸厄邪力,可侵腐灵气,污损法宝,极其难缠.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]-50%法宝飞行速度(根本)\n+1500%法宝威力[/color][/size]</EffectDesc>
+		<Modifier>效果1669728307尸夜行</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728465百厄之身">
+		<DisplayName>百厄之身</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_sha</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>尸秽诡力已染指天道,气运与天命皆被百厄所阻,无法再影响自身.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]+1000%机缘.[/color][/size]</EffectDesc>
+		<Modifier>效果1669728465百厄之身</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728108野鬼异术">
+		<DisplayName>野鬼异术</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>长年吐纳尸身浊气,邪质入体,使肉身干枯,精神涣散,宛若野鬼.虽有百害,却可使肉身不再排斥尸厄秽力,修行此经更加得心应手.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]-5%根骨\n-5神识\n+20%黑尸邪经功法匹配度.[/color][/size]</EffectDesc>
+		<Modifier>效果1669728108野鬼异术</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728189厄炼法">
+		<DisplayName>厄炼法</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>一种以尸厄之气蕴养法宝的秘术,可大幅提高法宝威力,但会降低法宝灵性.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]-25%法宝转向速度(根本)\n+500%法宝威力 [/color][/size]</EffectDesc>
+		<Modifier>效果1669728189厄炼法</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728245元轮死败">
+		<DisplayName>元轮死败</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>自枯命元,使其死败,腐生厄力,汲为己用.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]-50%潜力\n-500年寿元\n+1000%法宝威力\n+1000%灵气最大值[/color][/size]</EffectDesc>
+		<Modifier>效果1669728245元轮死败</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728125隐世法">
+		<DisplayName>隐世法</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>黑尸邪经中记载着两种特殊的法门,当江湖有序,正道强盛时,此法可隐匿自身行踪,悄然行事,以求暗中发展.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]-50%历练声望(根本).[/color][/size]</EffectDesc>
+		<Modifier>效果1669728125隐世法</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1669728144乱世法">
+		<DisplayName>乱世法</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>黑尸邪经中记载着两种特殊的法门,当天下大乱,鱼龙混杂时,此法可引人夺目,高调行事,适合在乱世中囊集信徒,强势崛起.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]+50%历练声望(根本).[/color][/size]</EffectDesc>
+		<Modifier>效果1669728144乱世法</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+</List></Esotericas>

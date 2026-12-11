@@ -1,0 +1,75 @@
+<ThingDefs><List>
+<ThingDef Type="Item" Name="Item_PeachTreeDZ" Parent="DrugBase">
+  <ThingName>大桃树断枝</ThingName>
+  <TexPath>res\Sprs\object\object_mukuteng01</TexPath>
+  <Color>ff6600</Color>
+  <TonglingHair>hairmukuteng</TonglingHair>
+  <Desc>度朔山神木"大桃树"的一截断枝。</Desc>
+  <MaxStack>1</MaxStack>
+  <MaxHitPoints>500</MaxHitPoints>
+  <Rate>12</Rate>
+  <Beauty>12</Beauty>
+  <ElementKind>Mu</ElementKind>
+  <Tags>
+    <Lable Name="ESSENCE" Level="1" />
+    <Lable Name="Item_MuEssence" Level="1" />
+  </Tags>
+  <Item Lable="Drug">
+    <Prices>
+      <TalkType>1</TalkType>
+      <BaseCount>1</BaseCount>
+      <li PriceTag="School">
+        <BuyPrice Value="1000" FriendPoint="3" />
+        <SalePrice Value="2000" />
+      </li>
+      <li PriceTag="Trade">
+        <BuyPrice Value="6000" />
+        <SalePrice Value="2000" />
+      </li>
+      <li PriceTag="Auction">
+        <BuyPrice Value="500" />
+        <SalePrice Value="0" />
+      </li>
+    </Prices>
+    <NotFengshuiItem>0</NotFengshuiItem>
+    <FabaoSuffix>藤,镇,棒,节,杖</FabaoSuffix>
+    <PhysicalLables>
+      <li>GreatThing_Ling</li>
+      <li>Soft2</li>
+    </PhysicalLables>
+    <Elixir>
+      <Ling>500000</Ling>
+    </Elixir>
+    <BeMaterial>
+      <FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+      <BeautyWhenBeMain>12</BeautyWhenBeMain>
+      <ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+      <LingNumberRate>0.45</LingNumberRate>
+    </BeMaterial>
+    <DevourDatas>
+      <li Name="Item_BodyPractice_ShengMingLv1" Count="15" Rate="1" />
+      <li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="1" />
+      <li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.5" />
+      <li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.25" />
+      <li Name="Item_BodyPractice_ShengMingLv3" Count="1" Rate="0.1" />
+      <li Name="Item_BodyPractice_EXMu" Count="1" Rate="0.1" />
+    </DevourDatas>
+  </Item>
+  <Ling>
+    <AddionLing>60</AddionLing>
+    <AddionRadius>3</AddionRadius>
+    <AddionFailing>0.9</AddionFailing>
+    <AddionFailRadius>1</AddionFailRadius>
+    <Attenuation>0.1</Attenuation>
+    <Absorption>0.8</Absorption>
+    <Accommodate>40</Accommodate>
+  </Ling>
+  <Element>
+    <Kind>Mu</Kind>
+    <Value>12</Value>
+    <Radius>5</Radius>
+    <Failing>0.9</Failing>
+    <FailRadius>1</FailRadius>
+  </Element>
+</ThingDef>
+</List></ThingDefs>

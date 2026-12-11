@@ -1,0 +1,186 @@
+<Gongs><List>
+	<Gong Name="功法1666337572春江花月潇湘曲"> 
+		<DisplayName>春江花月潇湘曲</DisplayName>
+		<Desc>琴圣虞弦所留道统.
+虞弦以琴入道,又被称之为乐圣,尤其擅奏高山流水,海浪清鸣.
+其滞留人间一千二百年,只为与妻一同飞升.然其妻始终无法跨过那道坎,最后寿元耗尽,于望水楼台香消玉殒.
+虞弦留下最后之绝唱"春江花月潇湘曲"后,焚琴葬妻,斩断凡尘,飞升仙界.
+此曲风花雪月,温柔婉转,九曲回肠.其中更藏有一篇无上登仙之法,乃虞弦毕生之所学,只有精通琴艺且悟性过人者方可得见.</Desc>
+		<SelectDesc>1.此功法对雅艺和艺术有较高要求.
+2.不善争斗,不擅炼丹,略通炼器.
+3.拥有许多清心养志之术.
+4.须常备琴鸟,以供创作.
+是否学习此功法?</SelectDesc>
+		<FiveBaseNeed>4,-1,6,8,-1</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Shui</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>-1</Hide>
+		<Stages>
+
+			<Stage Name="Stage1" Level="2">
+				<DisplayName>铮铮</DisplayName>
+				<Desc>铿锵有力,顿挫有致,此为初窥门径.</Desc>
+				<Value>1200</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>闻天下声</DisplayName>
+						<Desc>欲练琴,先听琴,博闻天下群声,了然于胸,方可更进一步.[color=#D06508]\n此瓶颈悟性越低,越难突破。\n突破后可提高基础心情.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Intelligence_1_5_25</SuccessChange>
+						<FailedChangeAdd>Intelligence_1_5_25</FailedChangeAdd>
+						<AddModifier>Base_S1_2_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>练百家琴</DisplayName>
+						<Desc>博览众家之长,以进琴道.[color=#D06508]\n此瓶颈雅艺越低,越难突破,且会消耗琴谱.\n高等阶高品质的琴谱可提高突破后效果.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<ItemCost>
+							<Item name="Item_FunMusic"/>
+						</ItemCost>
+						<SuccessChange>YY_1_1_1</SuccessChange>
+						<FailedChangeAdd>YY_1_1_1</FailedChangeAdd>
+						<AddModifier>Base_S1_2_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage2" Level="4">
+				<DisplayName>悠扬</DisplayName>
+				<Desc>琴音悠扬,渊远流长,此为渐入佳境.</Desc>
+				<Value>3000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>道心养琴</DisplayName>
+						<Desc>道心圆润,琴音方可祥和,虽谓养琴,实养心也.[color=#D06508]\n此瓶颈须心境稳定,不可大喜大悲,方能突破.\n突破后可提高心境.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>XJWD_1_1_1</SuccessChange>
+						<FailedChangeAdd>XJWD_1_1_1</FailedChangeAdd>
+						<AddModifier>Base_S1_4_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>合道天音</DisplayName>
+						<Desc>以琴音为引,得入大道.[color=#D06508]\n此瓶颈雅艺越低,越难突破,且会消耗琴谱.\n突破后可视琴谱等阶增加些许潜力.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<ItemCost>
+							<Item name="Item_FunMusic"/>
+						</ItemCost>
+						<SuccessChange>YY_1_1_2</SuccessChange>
+						<FailedChangeAdd>YY_1_1_2</FailedChangeAdd>
+						<AddModifier>Base_S1_4_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage3" Level="6">
+				<DisplayName>流水</DisplayName>
+				<Desc>高山流水,清脆连绵,此为登堂入室.</Desc>
+				<Value>3000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>琴心意合</DisplayName>
+						<Desc>心意气平,于与琴合,两相交映,琴我共鸣.[color=#D06508]\n此瓶颈须心境稳定,不可大喜大悲,方能突破.\n突破后可提高心境.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>XJWD_1_1_1</SuccessChange>
+						<FailedChangeAdd>XJWD_1_1_1</FailedChangeAdd>
+						<AddModifier>Base_S1_6_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>无我成道</DisplayName>
+						<Desc>奏七弦,演七丝,忘我流鸣,沉醉天音.与无我之境中缔结成丹.曲停之日,便是丹成之时.[color=#D06508]\n此瓶颈突破会消耗琴谱.\n高阶琴谱可为结丹提供额外加成.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_FunMusic"/>
+						</ItemCost>
+						<AddModifier>Base_S1_6_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage4" Level="8">
+				<DisplayName>绕梁</DisplayName>
+				<Desc>余音绕梁,耳有回响,此为小有所成.</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>琼引鸢鸣</DisplayName>
+						<Desc>以仙籁之天音引渡金丹之灵性.每至琴音深处,金丹常以鸢歌附会,似有生命.[color=#D06508]\n此瓶颈艺术越低,越难突破.\n突破后可提高心境.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>YS_1_1_1</SuccessChange>
+						<FailedChangeAdd>YS_1_1_1</FailedChangeAdd>
+						<AddModifier>Base_S1_8_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>瑶珍元神</DisplayName>
+						<Desc>奏以仙籁,使金丹逐渐与琴音和鸣,随着琴音渐扬,金丹亦愈颤愈烈.直至尽时,金丹随之碎裂,从中升出一湛蓝小人,是为瑶珍元神.[color=#D06508]\n此瓶颈艺术越低,越难突破,且会消耗琴谱.\n琴谱等阶越高,突破后效果越好.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<ItemCost>
+							<Item name="Item_FunMusic"/>
+						</ItemCost>
+						<SuccessChange>YS_1_1_2</SuccessChange>
+						<FailedChangeAdd>YS_1_1_2</FailedChangeAdd>
+						<AddModifier>Base_S1_8_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage5" Level="10">
+				<DisplayName>幽韵</DisplayName>
+				<Desc>幽韵阮婉,娓娓道来,此为出神入化.</Desc>
+				<Value>5000000</Value>
+				<Necks>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>伤音成曲</DisplayName>
+						<Desc>以太伤之音,谱太伤之曲.此曲淡郁清冷,委婉连绵,最是感人肺腑,动人至深.正所谓凄凄悲歌,最为情深.此乃是借最具感染力的伤音做曲以踏入化境的方法,可大幅降低瓶颈难度,但此法会使自己深陷忧伤,久久不能忘怀.[color=#D06508]\n此瓶颈突破难度已被大幅降低.\n突破后可全面提高属性,但大幅降低心情.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.7</SuccessChange>
+						<AddModifier>Base_S1_10_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>南柯幽梦</DisplayName>
+						<Desc>随幽曲,入大梦.历经生死百态,十世轮回,与红尘中洗练,结无暇之道心.[color=#D06508]\n此瓶颈突破会消耗琴谱,且须经历十世大梦,突破时间极长,但成功率很高.\n突破后可回复损失心情并提高全属性,且琴谱等阶越高,突破后效果越好.[/color]</Desc>
+						<CostTime>6000</CostTime>
+						<ItemCost>
+							<Item name="Item_FunMusic"/>
+						</ItemCost>
+						<SuccessChange>0.9</SuccessChange>
+						<AddModifier>Base_S1_10_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage6" Level="12">
+				<DisplayName>清音</DisplayName>
+				<Desc> 清而透骨,鸣而不惊,此为天人合一.</Desc>
+				<Value>3000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>羽台飞仙</DisplayName>
+						<Desc>渡过劫雷洗练,便可飞升成仙.</Desc>
+						<ThunderValue>600000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>Base_S1_12_1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+		</Stages>
+	</Gong>
+</List></Gongs>

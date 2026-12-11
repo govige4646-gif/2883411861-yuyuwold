@@ -1,0 +1,211 @@
+<ModifierDefs><List>
+
+	<Modifier Name="效果1665999079万古长青" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="AgeCostSpeed" BAddP="-1"/>
+            <li Name="MaxAge" AddV="9999999"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666005460二玄心法" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddV="600"/>
+            <li Name="NpcFight_FabaoMaxLingAddP" BAddV="600"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666002906剑灵化身1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+		<li Name="Fabao" LevelOver="2"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_FabaoCoolDownAddP" AddP="-0.2"/>
+            <li Name="NpcFight_FabaoFlySpeedAddP" AddP="2"/>
+            <li Name="NpcFight_FabaoTurnSpeedAddP" AddP="2"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666005607神木辟邪" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,1.5</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="6.5"/>
+			<li Name="NightmareHappenPercent" BAddP="-1"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666003089度朔剑术" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="80"/>
+            <li Name="NpcFight_FabaoNum" AddV="-1"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="效果M1_37_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="5"/>
+			<li Name="NpcFight_FabaoLingRecoverK" AddP="1"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="80"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Modifiers_M1_MXST" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="20"/>
+			<li Name="InspirationCoefficient" AddP="0.6"/>
+		</Properties>
+		<Skills>
+			<li Name="Qi" LevelOver="20"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="效果1666005210白水长生" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MagicDamageRecoveryPowerAddV" AddP="0.5"/>
+            <li Name="EnvironmentDiseaseAddP" BAddP="-1"/>
+            <li Name="MaxAge" AddV="200"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666006601吐浊纳清" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NutritionWaterAutoRecover" AddV="0.5"/>
+			<li Name="NpcLingMaxValue" BAddV="70"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666006215太清醒目" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="FabaoMake_SuccessRateAddV" AddP="0.3"/>
+			<li Name="VisionRadius" AddP="2"/>
+			<li Name="ExperiencePrestigeAddP" AddP="2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="M1_4_8" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,1,1,1,1</BaseFive>
+	</Modifier>
+
+	<Modifier Name="M1_38_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1.5,1.5,1.5,1.5,1.5</BaseFive>
+	</Modifier>
+
+
+	<Modifier Name="效果1666004951道法自然" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="-0.2"/>
+            <li Name="ToleranceTMin" AddV="-50"/>
+            <li Name="ToleranceTMax" AddV="200"/>
+            <li Name="ComfyTMin" AddV="-20"/>
+            <li Name="ComfyTMax" AddV="80"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666002352仙源道种" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="5"/>
+            <li Name="NpcLingMaxValue" AddP="50"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1666003752枯木逢春" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+<li Name="NpcFight_SpellLingCostAddP" AddP="10"/>
+
+		</Properties>
+	</Modifier> 
+
+
+</List></ModifierDefs>

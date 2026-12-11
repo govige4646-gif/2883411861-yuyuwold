@@ -1,0 +1,34 @@
+<ModifierDefs><List>
+
+	<Modifier Name="效果测试" Type="Normal">
+		<DisplayName>效果测试</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<EffectBind>
+			<li Path="Effect/A/Prefabs/Aura/SpinningAura/SpinningLight" Bip="Dummy001"/>
+		</EffectBind>
+		<Properties>
+			<li Name="SpeedOfMindStateCoefficient" AddV="-0.4"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="text超级修炼" Type="Normal">
+		<DisplayName>超级修炼</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>99,99,99,99,99</BaseFive>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="999" BAddP="999" BddV="99999"/>
+			<li Name="MindStateBaseValue" AddV="2000"/>
+			<li Name="LingAbsorbSpeed" VAddP="20000" AddP="20000"/>
+			<li Name="NutritionToJingYuanK" BAddV="200" AddP="2000" AddV="2000"/>	
+			<li Name="NutritionWaterAutoRecover" BAddV="2000"/>	
+            <li Name="WorldMapFlySpeedAddP" AddV="1000"/>			
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

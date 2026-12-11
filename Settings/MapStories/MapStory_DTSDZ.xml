@@ -1,0 +1,50 @@
+<Stories><List>
+
+	<Story Name="Secrets_DTSDZ"  Parent="BaseFillingStory">
+		<DisplayName>度朔山秘闻</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现此处已是一片狼藉,大桃树枯败,枝干上缠绕着已不知道燃烧了多少岁月的烈焰,传闻居住于此的两位大能也不见踪影。</Desc>
+		<Selections>
+			<li>
+				<Display>寻找秘辛中记载的地点</Display> 
+				<Condition>
+				<![CDATA[	
+				1 == 1 
+				]]>
+				</Condition>
+				<OKResult>
+				<![CDATA[	
+					me:AddMsg(XT("[NAME]按图索骥,很快就在断壁边上找到一处暗格,里面藏着一截散发着惊人灵气的断枝。"));me:DropAwardItem("Item_PeachTreeDZ", 1); 
+					story:FinishSecret();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Secrets_SZMZ"  Parent="BaseFillingStory">
+		<DisplayName>师尊密藏</DisplayName>
+		<Desc>[NAME]来到[PLACE],童子像中记载的地点应该就在这附近。</Desc>
+		<Selections>
+			<li>
+				<Display>寻找童子像记载的地点</Display> 
+				<Condition>
+				<![CDATA[	
+                 1 == 1
+				]]>
+				</Condition>
+				<OKResult>
+				<![CDATA[	
+					me:AddMsg(XT("[NAME]顺着指引,很快就发现了一箱五极灵丹!"));me:DropAwardItem("Item_Dan_WJLDshit", 10); 
+					story:FinishSecret();
+				]]>
+				</OKResult>
+				<NOResult>
+								<![CDATA[	
+					me:AddMsg(XT("[NAME]找了半天都一无所获,只好无奈返回"));
+				]]>
+				</NOResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

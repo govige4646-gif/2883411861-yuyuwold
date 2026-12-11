@@ -1,0 +1,290 @@
+<SkillTree><List>
+
+	<Node Name="Tree_H1_0" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Magic_PrayForSun_1</Esoterica>
+		<DisplayName>驱云诀</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_2" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Magic_PrayForFohn</Esoterica>
+		<DisplayName>焚风术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+
+	<Node Name="Tree_H1_3" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Magic_Healing_Physique_1</Esoterica>
+		<DisplayName>伐毛洗髓之术</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_5" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_4</Esoterica>
+		<DisplayName>灼火诀</DisplayName>
+		<Level>Qi</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_6" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_7</Esoterica>
+		<DisplayName>离火真气</DisplayName>
+		<Level>Dan1</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_8" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_19</Esoterica>
+		<DisplayName>百道俱焚</DisplayName>
+		<Level>God</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_17" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_12</Esoterica>
+		<DisplayName>六丁秘焰</DisplayName>
+		<Level>Dan2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+	<Node Name="Tree_H1_21" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_6</Esoterica>
+		<DisplayName>赤足行</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Layers>
+			<li>Tree_H1_21_1</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Tree_H1_21_1" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_10</Esoterica>
+		<DisplayName>童子万里行</DisplayName>
+	</Node>
+
+	<Node Name="Tree_H1_23" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_16</Esoterica>
+		<DisplayName>万剑萧杀</DisplayName>
+		<Level>God</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_25" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_3</Esoterica>
+		<DisplayName>吞火功</DisplayName>
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Layers>
+			<li>Tree_H1_25_1</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+		<Node Name="Tree_H1_25_1" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_3_1</Esoterica>
+		<DisplayName>童子火炼法</DisplayName>
+	</Node>
+
+	<Node Name="Tree_H1_27" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_11</Esoterica>
+		<DisplayName>百转念大法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_29" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_20</Esoterica>
+		<DisplayName>真火仙胎</DisplayName>
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_31" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_8</Esoterica>
+		<DisplayName>伏焰真诀</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Layers>
+			<li>Tree_H1_31_1</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Tree_H1_31_1" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_18</Esoterica>
+		<DisplayName>演火盗天机</DisplayName>
+	</Node>
+
+	<Node Name="Tree_H1_33" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_17</Esoterica>
+		<DisplayName>童子洗身法</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Layers>
+			<li>Tree_H1_33_1</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Tree_H1_33_1" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_17_1</Esoterica>
+		<DisplayName>童子洗神法</DisplayName>
+	</Node>
+
+	<Node Name="Tree_H1_37" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_13</Esoterica>
+		<DisplayName>童子斩金乌</DisplayName>
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_45" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_2</Esoterica>
+		<DisplayName>童子金身</DisplayName>
+		<Level>Qi</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_48" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_14</Esoterica>
+		<DisplayName>副丹:术</DisplayName>
+		<Level>God</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_50" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_1</Esoterica>
+		<DisplayName>童子图</DisplayName>
+		<Level>Qi</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_51" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_5</Esoterica>
+		<DisplayName>丹田道鼎</DisplayName>
+		<Level>Dan1</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_52" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_9</Esoterica>
+		<DisplayName>副丹</DisplayName>
+		<Level>Dan2</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_H1_58" Gong="功法1666626116焚道童子逆天神功">
+		<Esoterica>Esotericas_H1_15</Esoterica>
+		<DisplayName>副丹:道</DisplayName>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+</List></SkillTree>

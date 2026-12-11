@@ -1,0 +1,380 @@
+<Esotericas><List>
+
+	<Esoterica Name="J1665510198怒狮恶相">
+		<DisplayName>怒狮恶相</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>锋芒毕露，气势凛人，令人心胆生惧。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]-20%魅力
++500％灵气上限
++20战斗技能（突破上限）[/color][/size]</EffectDesc>
+		<Modifier>效果1665510198怒狮恶相</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	
+	<Esoterica Name="J1665511107狮子吼">
+		<DisplayName>狮子吼</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>可以以血气发出震耳狮啸，使敌人心胆惧裂。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+1000%灵气最大值
+习得战斗法术：狮子吼
+用狮啸震慑敌人，使其在一段时间内-30%防御力。[/color][/size]</EffectDesc>
+		<Modifier>效果1665511107狮子吼</Modifier>	
+		<Skills>
+			<li>Ls_J1</li>
+		</Skills>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+		<Esoterica Name="J1_百劫斩道_JN">
+		<DisplayName>百劫斩道</DisplayName>
+		<Icon>res/Sprs/ui/icon_zaizaoxingshen01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>在战斗中可以完全激发身体潜力，提高法宝攻击力。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]习得战斗法术：百劫斩道。[/color][/size]</EffectDesc>
+		<Modifier></Modifier>	
+		<Skills>
+			<li>FabaoSkill_J1</li>
+		</Skills>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665509539百锻真骨">
+		<DisplayName>百锻真骨</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>淬炼自身根骨，但因为此法太过刚猛，会折损寿元</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]损耗10年寿元
++5%根骨
++140%法宝威力[/color][/size]</EffectDesc>
+		<Modifier>效果1665509539百锻真骨</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+		<Esoterica Name="J1665509539百锻真骨_1">
+		<DisplayName>百锻真骨</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>淬炼自身根骨，但因为此法太过刚猛，会折损寿元</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]损耗20年寿元
++5%根骨
++25%法宝威力（根本）[/color][/size]</EffectDesc>
+		<Modifier>效果1665509539百锻真骨_1</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	
+		<Esoterica Name="J1665509539百锻真骨_2">
+		<DisplayName>百锻真骨</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>淬炼自身根骨，但因为此法太过刚猛，会折损寿元</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]损耗40年寿元
++10%根骨
++4御器（突破上限）[/color][/size]</EffectDesc>
+		<Modifier>效果1665509539百锻真骨_2</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665510500大凶血气">
+		<DisplayName>大妖凶气</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>来自大妖金猊的秘法，可激发体内妖血，使自身凶气冲霄，精力无穷，但会透支自身。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10%根骨
++100%法宝威力
++1000%寿命流逝速度
+永不疲惫！[/color][/size]</EffectDesc>
+		<Modifier>效果1665510500大凶血气</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665511234金钟神术">
+		<DisplayName>金钟神术</DisplayName>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>狻猊狮王的护身之术.修习此法后,毛发会逐渐蜕变为金色,金猊之称由此而来。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Barrier</Type>
+		<EffectDesc>[size=10][color=#D06508]+30%灵气护盾抵挡效率[/color][/size]</EffectDesc>
+		<Modifier>效果1665511234金钟神术</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665511941逆天改命">
+		<DisplayName>斩天夺命</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_tian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>逆转天道命数，补回折损寿元，但会遭受天谴。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+2000%法宝威力
++2000寿元
++50天谴值[/color][/size]</EffectDesc>
+		<Modifier>效果1665511941逆天改命</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665510351八十八剑">
+		<DisplayName>八十八剑</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>宁王改进后的剑诀共有八十八种变化，十分灵活且凶险。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+0.5法宝转向速度
++0.5法宝飞行速度
++0.5法宝击退抗性
++100%法宝灵气上限
++100%法宝回灵速度[/color][/size]</EffectDesc>
+		<Modifier>效果1665510351八十八剑</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	<Esoterica Name="JN_J1_Dan2_7">
+		<DisplayName>煞剑</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>将凶煞妖丹中的妖灵气注入剑中，提高其威力。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+1250%法宝威力[/color][/size]</EffectDesc>
+		<Modifier>XG_J1_Dan2_7</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	<Esoterica Name="JN_J1_Dan2_7_1">
+		<DisplayName>煞剑</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>完全使用妖灵气控制法宝，比普通灵气更有效率。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+50%法宝灵气补充倍率[/color][/size]</EffectDesc>
+		<Modifier>XG_J1_Dan2_7_1</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665511396真雷炼剑">
+		<DisplayName>无妄心诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>宁王所创心诀，可清心明目，忘却烦忧。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+20心境
++10%悟性
++10%神识
++1000%疼痛忍耐力
+[/color][/size]</EffectDesc>
+		<Modifier>效果1665511396真雷炼剑</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665510036祭剑术">
+		<DisplayName>吞剑术</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichuyujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>将法宝置入体内祭炼，血肉交汇，可以从根本上提高武器灵性。但此法会造成剧烈疼痛，非大毅力者不可尝试。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+50%疼痛忍耐力
++20%法宝转向速度（根本）
++20%法宝灵气上限（根本）
++20%法宝回灵速度（根本）
+承受剧痛！[/color][/size]</EffectDesc>
+		<Modifier>效果1665510036祭剑术</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="J1665511554狮王斩道剑">
+		<DisplayName>狮王斩道剑</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>14</Difficulty>
+		<Desc>斩道八十八剑心决中的终极一剑，威力惊人。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+1500%法宝威力
++1500%法宝回灵
++1500%法宝灵气[/color][/size]</EffectDesc>
+		<Modifier>效果1665511554狮王斩道剑</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	<Esoterica Name="JN_SWZDJ_1">
+		<DisplayName>剑道大成</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc>完全大成的斩道八十八剑心诀会拥有不可思议的玄妙秘力。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<GodSoulCount>1</GodSoulCount>
+		<EffectDesc>[size=10][color=#D06508]+2000%法宝威力
++1额外法宝栏位
++1元神分神[/color][/size]</EffectDesc>
+		<Modifier>效果狮王斩道剑J1_SWZDJ_1</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+
+	<Esoterica Name="劫炼术J1_ｂ_1">
+		<DisplayName>劫炼术</DisplayName>
+		<Hide>2</Hide>
+		<Icon>res/Sprs/ui/icon_ruding01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：劫炼术\n一种十分霸道的入定修炼之术。
+相对于入定：-75％精元消耗
+相对于入定：+125％修炼速度
+相对于入定：+100％寿元消耗速度
+每次使用都会立即燃烧20年寿元。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>ClosedDoor_J1</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="妖念通感J">
+		<DisplayName>妖念通感</DisplayName>
+		<Icon>res/Sprs/ui/icon_ruding01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<EffectDesc>[size=10][color=#D06508]习得神通：通心术（金）
+使用金属性灵气，使动物产生忧虑的情感，促进其灵智的觉醒。此举有伤天道，会折损５年寿元。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Magic_Worry</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="J1665510673狮狩斩">
+		<DisplayName>狮狩斩</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>八十八剑中的杀招，如猛兽扑食，恶狮狩猎般凶狠且气势汹汹。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+6法宝击退距离
++600%法宝威力[/color][/size]</EffectDesc>
+		<Modifier>效果1665510673狮狩斩</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	<Esoterica Name="JN_J1_Dan2_9">
+		<DisplayName>狮王剑意</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>使剑中带有一往无前的坚决剑意，几乎不可能被逼退。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Jin</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+1000%法宝击退抗性[/color][/size]</EffectDesc>
+		<Modifier>XG_J1_Dan2_9</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+</List></Esotericas>

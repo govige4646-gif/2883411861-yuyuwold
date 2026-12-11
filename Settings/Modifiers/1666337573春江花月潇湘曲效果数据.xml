@@ -1,0 +1,259 @@
+<ModifierDefs><List>
+
+
+	<Modifier Name="Modifier_S1_666336679红尘真仙" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="100"/>
+			<li Name="BaseEmotionAddV" AddV="100"/>
+			<li Name="NutritionWaterAutoRecover" AddV="100"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddP="1"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666336888熏香听曲" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="20"/>
+<li Name="SpeedOfMindStateCoefficient" AddP="-0.2"/>
+
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666337215太和绝清" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="1.6"/>
+			<li Name="SpeedOfMindStateCoefficient" AddP="-0.2"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666337363天山飞瀑" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddP="15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Modifier_S1_666337363天山飞瀑_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddP="24"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Modifier_S1_666336963玉尾论调" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="ArtRateValue" AddP="0.3"/>
+		</Properties>
+		<Skills>
+			<li Name="Art" LevelOver="10"/>
+		</Skills>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666337146玉水天容" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,2,0,0</BaseFive>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666337313天音净心" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="25"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666337465瑶珍开悟" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,2,0</BaseFive>
+		<Properties>
+			<li Name="IntelligenceSkillEXPConstant" AddP="0.2"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666335408白泉玉瓶" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddP="0.1"/>
+
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666335698副丹" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="10"/>
+<li Name="LingAbsorbSpeed" AddP="10"/>
+
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666335944化丹：琴" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="ArtRateValue" AddP="0.6"/>
+			<li Name="NpcLingMaxValue" AddP="1200"/>
+		</Properties>
+		<Skills>
+			<li Name="Art" LevelOver="20"/>
+		</Skills>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666336047化丹：器" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="10"/>
+<li Name="FabaoMake_LingInheritRateAddV" AddV="0.8"/>
+<li Name="FabaoMake_QualityAddV" AddV="0.08"/>
+
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="Modifier_S1_666336396燕归来" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<GlobleModifiers>
+			<li>Modifier_S1_YGL</li>
+		</GlobleModifiers>
+	</Modifier>
+
+	<Modifier Name="Modifier_S1_YGL" Type="Normal">
+		<DisplayName>燕归来</DisplayName>
+		<Desc>+12%艺术,+4雅艺</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="ArtRateValue" AddP="0.12"/>
+		</Properties>
+		<Skills>
+			<li Name="Art" Level="4"/>
+		</Skills>
+	</Modifier>
+
+
+
+	<Modifier Name="Modifier_S1_666336442长平曲" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<GlobleModifiers>
+			<li>Modifier_S1_CPQ</li>
+		</GlobleModifiers>
+	</Modifier>
+
+	<Modifier Name="Modifier_S1_CPQ" Type="Normal">
+		<DisplayName>长平曲</DisplayName>
+		<Desc>+10心境</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="10"/>
+		</Properties>
+	</Modifier>
+
+
+	<Modifier Name="Modifier_S1_666336481凤来仪" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<GlobleModifiers>
+			<li>Modifier_S1_FLY</li>
+		</GlobleModifiers>
+	</Modifier> 
+
+   <Modifier Name="Modifier_S1_FLY" Type="Normal">
+		<DisplayName>凤来仪</DisplayName>
+		<Desc>+20%工作效率</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+	    <Properties>
+	    	<li Name="GlobalEfficiency" AddV="0.2"/>
+	    </Properties>
+	</Modifier>
+	
+</List></ModifierDefs>

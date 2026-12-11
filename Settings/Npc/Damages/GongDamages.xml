@@ -1,0 +1,51 @@
+<DamageDefs><List>
+
+<!	<Damage Name="BodyPractice_Jin_ThunderDamage">      
+<!		<DisplayName>雷殛</DisplayName>                                      <!--血肉，内脏-->
+<!		<Lable>Jin</Lable>            <!--伤害类别-->
+<!		<TreatConstant>0</TreatConstant>  <!-- 是否可以自愈-->
+<!		<ValueMin>0.2</ValueMin>    <!-- 最低损伤器官百分比-->
+<!		<ValueMax>1</ValueMax>       <!--最高损伤器官百分比-->
+<!		<Pain>0.2</Pain>               <!--疼痛程度-->
+<!		<Trend>0.2</Trend>			<!--恶化速度-->
+<!		<Previous></Previous>      <!--治疗后转变的伤势-->
+<!		<Next></Next>              <!--恶化后转变的伤势-->
+<!	</Damage>
+
+	<Damage Name="XinXueJiJian">
+		<DisplayName>吞剑！</DisplayName>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>0</ValueMin>
+		<ValueMax>0</ValueMax>
+		<Pain>1.4</Pain>
+		<Trend>0</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+	
+	<Damage Name="ZhenQiYiShangYanZhong">
+		<DisplayName>真气溢伤</DisplayName>
+		<Lable>Ling</Lable>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>0.5</ValueMin>
+		<ValueMax>0.9</ValueMax>
+		<Pain>1.4</Pain>
+		<Trend>0.1</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+	
+	<Damage Name="ShiHaiShouFen">
+		<DisplayName>识海受焚</DisplayName>
+		<Lable>Huo</Lable>
+		<TreatConstant>0</TreatConstant>
+		<ValueMin>0.5</ValueMin>
+		<ValueMax>0.9</ValueMax>
+		<Pain>1.4</Pain>
+		<Trend>0.1</Trend>
+		<Previous></Previous>
+		<Next></Next>
+	</Damage>
+	
+	
+</List></DamageDefs>

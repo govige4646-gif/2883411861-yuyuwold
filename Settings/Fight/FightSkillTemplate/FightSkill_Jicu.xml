@@ -1,0 +1,146 @@
+<FightSkills><List>
+
+	<Skill Name="Ls_J1">		
+		<DisplayName>狮子吼</DisplayName>
+		<Kind>Script</Kind>
+		<Desc>用狮啸震慑敌人，使其在25秒内减少30%的防御力。</Desc>
+		<Icon>res\Sprs\ui\icon_xianji01</Icon>
+		<IsTemplate>0</IsTemplate>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>60</CD>
+		<LingCost>1000</LingCost>
+		<AttackRange>500</AttackRange>
+		<SingAni>ShiFaStart</SingAni>
+		<CastAni>ShiFaLoop</CastAni>
+		<SelectType>SelectThingNotSelf</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<Value>1</Value>
+		<Shape>Single</Shape>
+		<ClassName>lingshou_addmodifer</ClassName>
+		<SValue>J1_狮子吼</SValue>
+	</Skill>
+
+	<Skill Name="FabaoSkill_J1">
+		<DisplayName>百劫斩道</DisplayName>
+		<Desc></Desc>
+		<Icon>res\Sprs\ui\icon_zaizaoxingshen01</Icon>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Fabao</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>120</CD>
+		<LingCost>0</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng8</CastAni>
+		<Value>0.8</Value>
+		<Value2>90</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>54</HitEffect>
+	</Skill>
+	
+	<Skill Name="M1_SF_KMFC"><!--恢复技能基础模板 --> 
+		<DisplayName>枯木逢春</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.1</SingTime>
+		<CD>200</CD>
+		<LingCost>500</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>700</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		<Shape>Single</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>66</HitEffect>
+	</Skill>
+	
+    <Skill Name="M1_SF_BMJJ">		
+		<DisplayName>百蔓交结</DisplayName>
+		<Kind>Script</Kind>
+		<Desc>使一个敌人在25秒内-90%移动速度和法宝飞行速度。</Desc>
+		<Icon>res\Sprs\ui\icon_xianji01</Icon>
+		<IsTemplate>0</IsTemplate>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>100</CD>
+		<LingCost>0</LingCost>
+		<AttackRange>500</AttackRange>
+		<SingAni>ShiFaStart</SingAni>
+		<CastAni>ShiFaLoop</CastAni>
+		<SelectType>SelectThingNotSelf</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<Value>1</Value>
+		<Shape>Single</Shape>
+		<ClassName>lingshou_addmodifer</ClassName>
+		<SValue>JNXG_M1_BMJJ</SValue>
+	</Skill>
+	
+	<Skill Name="Fight_H1_ZHJ">
+		<DisplayName>灼火决</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Huo</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>15</CD>
+		<LingCost>150</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>150</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Target</SelectType>
+		<HitEffect>39</HitEffect>
+	</Skill>
+	
+	<Skill Name="Fight_H1_LHY">
+		<DisplayName>离火焰</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Huo</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>300</CD>
+		<LingCost>0</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>300</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Target</SelectType>
+		<HitEffect>39</HitEffect>
+	</Skill>
+	
+		<Skill Name="Fight_H1_BDJF"><!--伤害技能基础模板 --> 
+		<DisplayName>百道俱焚</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Huo</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>2</SingTime>
+		<CD>100</CD>
+		<LingCost>200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>100</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>18</MissileEffect>
+		<HitEffect>56</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+	
+</List></FightSkills>

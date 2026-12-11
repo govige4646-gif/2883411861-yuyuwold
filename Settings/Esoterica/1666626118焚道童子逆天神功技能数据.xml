@@ -1,0 +1,441 @@
+<Esotericas><List>
+	
+			<Esoterica Name="Esotericas_H1_1">
+				<DisplayName>童子图</DisplayName>
+				<Icon>res/Sprs/ui/icon_jichu</Icon>
+				<StarLevel>0</StarLevel>
+				<Difficulty>2</Difficulty>
+				<Desc>功法第一页画有一赤发红须童子.此童子颧骨高耸,体型干瘦,面相怪异,似童非童,似老非老,底下还写有一行小字:"虔心供我,方见天书."</Desc>
+				<GLevel>Qi</GLevel>
+				<Element>Huo</Element>
+				<Type>None</Type>
+				<EffectDesc>[size=10][color=#D06508]解锁功法技能.[/color][/size]</EffectDesc>
+				<Modifier>Modifier_H1_1</Modifier>
+				<Spells></Spells>
+				<Magics></Magics>
+				<Dans></Dans>
+			</Esoterica>
+	
+	<Esoterica Name="Esotericas_H1_2">
+		<DisplayName>童子金身</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>记录着一处焚道童子留给传承者的宝物藏匿点,需要在丹田中凝练并供奉童子金身,虔心祭拜,方可获知.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]解锁秘闻:师尊密藏.[/color][/size]</EffectDesc>
+		<Secrets>
+			<li>1666177960</li>
+		</Secrets>
+		<Modifier>Modifier_H1_2</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_3">
+		<DisplayName>吞火功</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>拜火教神通,并非吞火与腹,而是一种吐纳净火之灼气的呼吸法,有提神开悟之效.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Qi</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+6%神识\n+6%悟性.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_3</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_3_1">
+		<DisplayName>童子火炼法</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>焚道童子改进之法,虽更为霸道,但效果大幅提高.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10%神识\n+10%悟性.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_3_1</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_4">
+		<DisplayName>灼火诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>拜火教神通,可凝聚真火伤害敌人.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Qi</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得术法:灼火诀.\n凝聚真火伤害一个敌人.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_4</Modifier>
+		<Skills>
+			<li>Fight_H1_ZHJ</li>
+		</Skills>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_5">
+		<DisplayName>丹田道鼎</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>拜火教镇教之法,于丹田侧金丹外结一尊道鼎,可储存额外灵气.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Qi</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10%灵气上限(根本)[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_5</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_6">
+		<DisplayName>赤足行</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>拜火教神通,十分善于长途跋涉.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Dan1</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+4历练飞行速度[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_6</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_7">
+		<DisplayName>离火真气</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>在体内蕴养一团离火,可提高术法威力但会影响心境.离火可在战斗时可放出伤敌,但每次放出后要重新蕴养.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Dan1</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]-25%心境稳定度.\n+300%法术威力.\n习得术法:离火焰.\n放出体内离火对一个敌人造成火系伤害.此离火乃是事先凝结,挥手即放,无需施法,且无需消耗灵气,但冷却时间较长.[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Fight_H1_LHY</li>
+		</Skills>
+		<Modifier>Modifier_H1_7</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_8">
+		<DisplayName>伏焰真诀</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>拜火教控火秘术,可大幅提高术法威力.此火还可用于炼丹.但凶猛有余,精细不足.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Dan1</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]+50%炼丹速度\n-5%炼丹成功率\n+500%法术威力\n+500%法术灵气消耗.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_8</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+			<Esoterica Name="Esotericas_H1_9">
+				<DisplayName>副丹</DisplayName>
+				<Icon>res/Sprs/ui/icon_jichu</Icon>
+				<Hide>2</Hide>
+				<StarLevel>1</StarLevel>
+				<Difficulty>5</Difficulty>
+				<Desc>拜火教镇教之法,效仿结丹之法,将灵气汇聚与道鼎上,凝练成为副丹.</Desc>
+				<PreNeed>
+					<li>Esotericas_H1_1</li>
+				</PreNeed>
+				<GLevel>Dan2</GLevel>
+				<Element>Huo</Element>
+				<Type>Gong</Type>
+				<EffectDesc>[size=10][color=#D06508]+650%灵气上限\n+650%灵气恢复速度.[/color][/size]</EffectDesc>
+				<Modifier>Modifier_H1_9</Modifier>
+				<Spells></Spells>
+				<Magics></Magics>
+				<Dans></Dans>
+			</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_10">
+		<DisplayName>童子万里行</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>焚道童子改进之法,更加全面.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+3历练飞行速度.\n+100%移动速度.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_10</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	<Esoterica Name="Esotericas_H1_11">
+		<DisplayName>百转念大法</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>正所谓物极必反,否极泰来,焚鼎灼念虽会降低心境,但至极境,反可使心我空明.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]心境低于60时,+100心境.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_11</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_12">
+		<DisplayName>六丁秘焰</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>焚道童子自栖霞洞天所盗秘法,可凝炼六丁神火,相传为老君八卦炉中之火,乃文火之首,更是炼丹师梦寐以求之神通.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<Type>Dan</Type>
+		<EffectDesc>[size=10][color=#D06508]+200%法术威力\n+0.2炼丹产量\n+0.2炼丹成功率.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_12</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_13">
+		<DisplayName>童子斩金乌</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>焚道童子镇杀金乌,收其真火,反复揣摩后所创神通.\n金乌之火被称为武火之首,极具破坏力,修习此法可大幅提高法术威力.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>Dan2</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]+1500%法术威力\n+1500%法术灵气消耗.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_13</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_14">
+		<DisplayName>副丹:术</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>焚道童子改进之法.金丹化作元神后,丹田有空位.把副丹移至丹田中,将术法理解撰写为大道碎片,篆刻副丹上,促使其在灵气汇聚下进化为真正金丹.</Desc>
+		<Mutex>
+			<li>Esotericas_H1_15</li>
+		</Mutex>
+		<PreNeed>
+			<li>Esotericas_H1_9</li>
+		</PreNeed>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]-20%术法冷却时间(根本).[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_14</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_15">
+		<DisplayName>副丹:道</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>焚道童子改进之法.金丹化作元神后,丹田有空位.把副丹移至丹田中,将道法理解撰写为大道碎片,篆刻副丹上,促使其在灵气汇聚下进化为真正金丹.</Desc>
+		<Mutex>
+			<li>Esotericas_H1_14</li>
+		</Mutex>
+		<PreNeed>
+			<li>Esotericas_H1_9</li>
+		</PreNeed>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+20%灵气上限(根本).[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_15</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_16">
+		<DisplayName>万剑萧杀</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>一种奇门秘法,可同时驾驭漫天法宝一齐攻杀,威力惊人.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+10法宝数量.-5法宝数量上限.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_16</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_17">
+		<DisplayName>童子洗身法</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>焚道童子所创秘法,以天火洗身,有万般奥妙.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]+1500%法术威力\n+400极限温度\n+400舒适温度.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_17</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_17_1">
+		<DisplayName>童子洗神法</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>进一步洗练元神,从中诞生一缕分念,缔结成术法元灵,可在战斗中帮助施法,玄妙无比.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]+1500%法术威力\n+1500%法术灵气消耗\n+1术法元灵.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_17_1</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_18">
+		<DisplayName>演火盗天机</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>以真火气遮瞒天机,改变气运,可提高自身机缘.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+12%机缘.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_18</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_19">
+		<DisplayName>百道俱焚</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>焚道童子自仙人密藏所得神通,源自上古,可将万物化作一片火海,有毁天灭地之能.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>God</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得术法:百道俱焚.\n可对所有敌人造成伤害.[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Fight_H1_BDJF</li>
+		</Skills>
+		<Modifier>Modifier_H1_19</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esotericas_H1_20">
+		<DisplayName>真火仙胎</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_chi</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>灼火元神蜕变为真火仙胎后,可掌控元火真义,施展火道神通将不会消耗灵气.</Desc>
+		<PreNeed>
+			<li>Esotericas_H1_1</li>
+		</PreNeed>
+		<GLevel>God2</GLevel>
+		<Element>Huo</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]-100%术法灵气消耗(根本)[/color][/size]</EffectDesc>
+		<Modifier>Modifier_H1_20</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	
+</List></Esotericas>

@@ -1,0 +1,38 @@
+<Esotericas><List>
+
+	<Esoterica Name="技能测试">
+		<DisplayName>技能测试</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>用以测试</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Jin</Element>
+		<Type>None</Type>
+		<Exp>4000</Exp>
+		<EffectDesc>[size=10][color=#D06508]无介绍[/color][/size]</EffectDesc>
+		<Modifier>效果测试</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	<Esoterica Name="text超级修炼">
+		<DisplayName>超级修炼</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>大幅提高修炼能力,仅用以测试</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]满心境
+满修炼速度
+满五维[/color][/size]</EffectDesc>
+		<Modifier>text超级修炼</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+</List></Esotericas>

@@ -1,0 +1,310 @@
+<SkillTree><List>
+	<Node Name="Tree_S1_0" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_Healing_Damage_1</Esoterica>
+		<DisplayName>化伤术</DisplayName>
+		<Level>Qi</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_1" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_PrayForRain_1</Esoterica>
+		<DisplayName>求雨术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_2" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_ClosedDoor_1</Esoterica>
+		<DisplayName>入定之术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_6" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_GanLingShu</Esoterica>
+		<DisplayName>甘霖术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_7" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_RebornSelf</Esoterica>
+		<DisplayName>玄牝重生法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_10" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_BuidPuppet</Esoterica>
+		<DisplayName>赋灵术</DisplayName>
+		<Level>Qi</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_11" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_AbsorbGong_8_1</Esoterica>
+		<DisplayName>清心咒</DisplayName>
+		<Level>Dan1</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_12" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_MakeHorse_1</Esoterica>
+		<DisplayName>封灵术</DisplayName>
+		<Level>Qi</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_13" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_Healing_Charisma_1</Esoterica>
+		<DisplayName>再造形神之术</DisplayName>
+		<Level>God</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+	<Node Name="Tree_S1_18" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_AbsorbGong_10_1</Esoterica>
+		<DisplayName>慧剑斩念</DisplayName>
+		<Level>God</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_22" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_AbsorbGong_2_1</Esoterica>
+		<DisplayName>风月幻境</DisplayName>
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_23" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Magic_PrayForRainstorm</Esoterica>
+		<DisplayName>暴雨术</DisplayName>
+		<Level>God</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_34" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666336679红尘真仙</Esoterica>
+		<DisplayName>红尘真仙</DisplayName>
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_35" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666336888熏香听曲</Esoterica>
+		<DisplayName>熏香听曲</DisplayName>
+		<Level>Qi</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_36" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337215太和绝清</Esoterica>
+		<DisplayName>太和绝清</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_37" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337363天山飞瀑</Esoterica>
+		<DisplayName>天山飞瀑</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Tree_S1_37_1</li>
+		</Layers>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_37_1" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337363天山飞瀑_1</Esoterica>
+		<DisplayName>天山飞瀑</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="Tree_S1_38" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337526五才秘术</Esoterica>
+		<DisplayName>五才秘术</DisplayName>
+		<Level>God</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Tree_S1_38_1</li>
+		</Layers>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_38_1" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337526五才秘术_1</Esoterica>
+		<DisplayName>五才秘术</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="Tree_S1_40" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666336963玉尾论调</Esoterica>
+		<DisplayName>玉尾论调</DisplayName>
+		<Level>Qi</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_41" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337146玉水天容</Esoterica>
+		<DisplayName>玉水天容</DisplayName>
+		<Level>Dan1</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_42" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337313天音净心</Esoterica>
+		<DisplayName>天音净心</DisplayName>
+		<Level>Dan2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_43" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666337465瑶珍开悟</Esoterica>
+		<DisplayName>瑶珍开悟</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_56" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666336396燕归来</Esoterica>
+		<DisplayName>燕归来</DisplayName>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_57" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666336442长平曲</Esoterica>
+		<DisplayName>长平曲</DisplayName>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_S1_58" Gong="功法1666337572春江花月潇湘曲">
+		<Esoterica>Esoterica_S1_666336481凤来仪</Esoterica>
+		<DisplayName>凤来仪</DisplayName>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+</List></SkillTree>

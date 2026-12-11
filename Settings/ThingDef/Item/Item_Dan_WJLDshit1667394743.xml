@@ -1,0 +1,84 @@
+<ThingDefs><List>
+<ThingDef Type="Item" Name="Item_Dan_WJLDshit" Parent="DanBase">
+  <ThingName>五极灵丹</ThingName>
+  <TonglingHair>hairshit</TonglingHair>
+  <TexPath>res\Sprs\object\object_HULUdanyao04</TexPath>
+  <Desc>焚道童子留下的五极灵丹,味道好像有点奇怪...</Desc>
+  <Tags>
+    <Lable Name="_SHIT" Level="1" />
+    <Lable Name="Food" Level="0" />
+    <Lable Name="DiscipleFood" Level="0" />
+  </Tags>
+  <Frags>
+    <li Frag="Poo" />
+  </Frags>
+  <MaxStack>1</MaxStack>
+  <Beauty>10</Beauty>
+  <Rate>9</Rate>
+  <ElementKind>Tu</ElementKind>
+  <Item Lable="Other">
+    <Prices>
+      <TalkType>4</TalkType>
+      <BaseCount>99</BaseCount>
+      <li PriceTag="School">
+        <BuyPrice Value="5" />
+        <SalePrice Value="0" />
+      </li>
+      <li PriceTag="Trade">
+        <BuyPrice Value="10" />
+        <SalePrice Value="1" />
+      </li>
+      <li PriceTag="Auction">
+        <BuyPrice Value="100" />
+        <SalePrice Value="0" />
+      </li>
+    </Prices>
+    <FabaoSuffix>粪,砂,屎</FabaoSuffix>
+    <PhysicalLables>
+      <li>Rough2</li>
+      <li>LowDensity2</li>
+      <li>Shit</li>
+    </PhysicalLables>
+    <Food>
+      <EatDirectable>1</EatDirectable>
+      <Nutrition>50</Nutrition>
+      <Moods>
+        <li>Eat12</li>
+      </Moods>
+    </Food>
+    <Rot>
+      <RotSpeed>1.2</RotSpeed>
+      <DaysToRotStart>0</DaysToRotStart>
+      <DestroyThing></DestroyThing>
+      <TempMin>0</TempMin>
+      <LingMax>200</LingMax>
+    </Rot>
+    <DevourDatas>
+      <li Name="Item_BodyPractice_WuHui" Count="1" Rate="0.1" />
+    </DevourDatas>
+  </Item>
+  <Ling>
+    <AddionLing>0</AddionLing>
+    <AddionRadius>1</AddionRadius>
+    <AddionFailing>0</AddionFailing>
+    <AddionFailRadius>0</AddionFailRadius>
+    <Attenuation>0.05</Attenuation>
+    <Absorption>0.4</Absorption>
+    <Accommodate>1</Accommodate>
+  </Ling>
+  <Element>
+    <Kind>Tu</Kind>
+    <Value>0</Value>
+    <Radius>1</Radius>
+    <Failing>0</Failing>
+    <FailRadius>0</FailRadius>
+  </Element>
+  <Light>
+    <Value>30</Value>
+    <Failing>0.8</Failing>
+    <FailRadius>1</FailRadius>
+    <Radius>3</Radius>
+    <Color>FFFFFFFF</Color>
+  </Light>
+</ThingDef>
+</List></ThingDefs>

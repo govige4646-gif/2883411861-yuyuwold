@@ -1,0 +1,337 @@
+<Esotericas><List>
+
+	<Esoterica Name="Esoterica_S1_666336679红尘真仙">
+		<DisplayName>红尘真仙</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_hai</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>以仙境修为淬炼十世洗练之道心,化作红尘真仙.</Desc>
+		<GLevel>God2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+100心境
++100情绪
++100饮气效率
++100%灵气护盾强度[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666336679红尘真仙</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666336888熏香听曲">
+		<DisplayName>熏香听曲</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>点熏香,听幽曲,清心养志.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+20心境
++20%心境稳定度[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666336888熏香听曲</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337215太和绝清">
+		<DisplayName>太和绝清</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>虞弦观五莲山天池所创呼吸法,可使心境平稳,古然无波</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+500%灵气上限
++20%心境稳定度.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666337215太和绝清</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337363天山飞瀑">
+		<DisplayName>天山飞瀑</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>虞弦观天极峰飞流瀑所创心法，可使体内灵气如高山飞流般汹涌不绝.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+1500%灵气回复速度[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666337363天山飞瀑</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337363天山飞瀑_1">
+		<DisplayName>天山飞瀑</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>虞弦观天极峰飞流瀑所创心法，可使体内灵气如高山飞流般汹涌不绝.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+2400%灵气回复速度[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666337363天山飞瀑_1</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337526五才秘术">
+		<DisplayName>五才秘术</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>虞弦所创秘术.昔年,虞弦曾以此法化身四位乐师走遍天下,留下乐林五才之美名.虞弦飞升后,世人方知乐林五才,皆一人已.
+因虞弦未曾透露过此法之名,后人便将其命名为五才秘术.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]获得1个分神
+可传授[/color][/size]</EffectDesc>
+		<GodSoulCount>1</GodSoulCount>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337526五才秘术_1">
+		<DisplayName>五才秘术</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]获得3个分神[/color][/size]</EffectDesc>
+		<GodSoulCount>3</GodSoulCount>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666336963玉尾论调">
+		<DisplayName>玉尾论调</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>调琴试谱,论曲议调,改枢纠错,以进琴艺.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10雅艺(上限)
++30%艺术(琴棋书画)[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666336963玉尾论调</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337146玉水天容">
+		<DisplayName>玉水天容</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>正所谓相由心生,心境清明,样貌自然俊秀.</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+20%魅力[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666337146玉水天容</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337313天音净心">
+		<DisplayName>天音净心</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>与琴为伴,可净身心.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+25心境[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666337313天音净心</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666337465瑶珍开悟">
+		<DisplayName>瑶珍开悟</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>琴音有洗心明神之效,深耘此道,可使心明神慧,一点即通.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+20%悟性
++20%学习速度[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666337465瑶珍开悟</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666335408白泉玉瓶">
+		<DisplayName>白泉玉瓶</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>于丹田侧开一玉瓶,灵气液化成泉置于其中,可容纳额外的灵气.</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10%灵气上限(根本)[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666335408白泉玉瓶</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666335698副丹">
+		<DisplayName>副丹</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>效仿结丹之法,将金丹侧的玉瓶凝结为副丹,可获部分金丹威能.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<PreNeed>
+			<li>Esoterica_S1_666335408白泉玉瓶</li>
+		</PreNeed>
+		<Mutex>
+			<li>Esoterica_S1_666335944化丹：琴</li>
+		</Mutex>
+		<EffectDesc>[size=10][color=#D06508]+1000%灵气上限
++1000%灵气回复速度[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666335698副丹</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666335944化丹：琴">
+		<DisplayName>化丹：琴</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>金丹破碎成元神后,丹田空缺.将乐艺理解撰写为大道碎片,刻与副丹上,促使其进化,化作主丹.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<PreNeed>
+			<li>Esoterica_S1_666335698副丹</li>
+		</PreNeed>
+		<Mutex>
+			<li>Esoterica_S1_666336047化丹：器</li>
+		</Mutex>
+		<EffectDesc>[size=10][color=#D06508]+20雅艺(上限)
++60%艺术(琴棋书画)
++1200%灵气上限[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666335944化丹：琴</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666336047化丹：器">
+		<DisplayName>化丹：器</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>金丹破碎成元神后,丹田空缺.将道法理解撰写为大道碎片,刻与副丹上,促使其进化,化作主丹</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Refining</Type>
+		<PreNeed>
+			<li>Esoterica_S1_666335698副丹</li>
+		</PreNeed>
+		<Mutex>
+			<li>Esoterica_S1_666335944化丹：琴</li>
+		</Mutex>
+		<EffectDesc>[size=10][color=#D06508]+0.8炼器品阶
++0.08炼器品质
++1000%灵气上限[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666336047化丹：器</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666336396燕归来">
+		<DisplayName>燕归来</DisplayName>
+		<Icon>res/Sprs/ui/icon_huifuzengqiang01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>虞弦所创琴曲,曲风高雅,悠然自得,可陶冶情操.</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+4所有弟子雅艺
++12%所有弟子艺术(琴棋书画)[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666336396燕归来</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666336442长平曲">
+		<DisplayName>长平曲</DisplayName>
+		<Icon>res/Sprs/ui/icon_huifuzengqiang01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>虞弦所创琴曲,曲调清乐,可使人忘忧.后白方石为其填词,常被隐士传唱,此版又名长乐歌.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10所有弟子情绪及心境[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666336442长平曲</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_S1_666336481凤来仪">
+		<DisplayName>凤来仪</DisplayName>
+		<Icon>res/Sprs/ui/icon_huifuzengqiang01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>虞弦所创琴曲,曲调高亢,清亮透彻,铮铮琴声如响在心扉,非琴道宗师不可奏得.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+20%所有弟子工作效率.[/color][/size]</EffectDesc>
+		<Modifier>Modifier_S1_666336481凤来仪</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+</List></Esotericas>

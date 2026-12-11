@@ -1,0 +1,303 @@
+<SkillTree><List>
+	<Node Name="序列0" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_RobBodyLow_1</Esoterica>
+		<DisplayName>阴神夺舍</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列1" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_MakeSoulCrystal</Esoterica>
+		<DisplayName>凝珀诀</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列2" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_AbsorbGong_7_1</Esoterica>
+		<DisplayName>献祭</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列3" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_RobBodyHigh_1</Esoterica>
+		<DisplayName>阳神夺舍</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列5" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_MakePuppet</Esoterica>
+		<DisplayName>御灵术</DisplayName>
+		<Level>Qi</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列6" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_AbsorbLing_Live_1</Esoterica>
+		<DisplayName>冥灵真法</DisplayName>
+		<Level>Dan1</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列7" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_AbsorbGong_1_1</Esoterica>
+		<DisplayName>鼎炉吸真术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列8" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_Healing_Intelligence_1</Esoterica>
+		<DisplayName>醍醐灌顶之术</DisplayName>
+		<Level>God</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列11" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_AbsorbLing_Body_1</Esoterica>
+		<DisplayName>天妖化血术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列12" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_AbsorbGong_3_1</Esoterica>
+		<DisplayName>摄神御鬼大法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列13" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Gong11_LvUpEsoterica_4</Esoterica>
+		<DisplayName>九幽炼神</DisplayName>
+		<Level>God</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列21" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728227五噩三十六饮</Esoterica>
+		<DisplayName>五噩三十六饮</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列22" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728262黑尸九诀</Esoterica>
+		<DisplayName>黑尸九诀</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列25" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728052黄坟秘符</Esoterica>
+		<DisplayName>黄坟秘符</DisplayName>
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列31" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728170血饲法</Esoterica>
+		<DisplayName>血饲法</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列32" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728285乱坟葬己</Esoterica>
+		<DisplayName>乱坟葬己</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列33" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728307尸夜行</Esoterica>
+		<DisplayName>尸夜行</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列34" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728465百厄之身</Esoterica>
+		<DisplayName>百厄之身</DisplayName>
+		<Level>God2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列35" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728108野鬼异术</Esoterica>
+		<DisplayName>野鬼异术</DisplayName>
+		<Level>Qi</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列41" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728189厄炼法</Esoterica>
+		<DisplayName>厄炼法</DisplayName>
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列42" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728245元轮死败</Esoterica>
+		<DisplayName>元轮死败</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列50" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728125隐世法</Esoterica>
+		<DisplayName>隐世法</DisplayName>
+		<Level>Qi</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列52" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_SoulCrystalYouPowerUp</Esoterica>
+		<DisplayName>幽淬之法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列55" Gong="功法1669728897黑尸邪经">
+		<Esoterica>技能1669728144乱世法</Esoterica>
+		<DisplayName>乱世法</DisplayName>
+		<Level>Qi</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列57" Gong="功法1669728897黑尸邪经">
+		<Esoterica>Magic_PrayForDustStorm</Esoterica>
+		<DisplayName>尘暴术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+</List></SkillTree>

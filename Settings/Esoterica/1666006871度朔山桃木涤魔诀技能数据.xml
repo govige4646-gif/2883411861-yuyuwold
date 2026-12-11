@@ -1,0 +1,401 @@
+<Esotericas><List>
+
+	<Esoterica Name="技能1666004034插柳成央">
+		<DisplayName>插柳成央</DisplayName>
+		<Icon>res/Sprs/ui/icon_feisha01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>(未实装,等待更新,现版本可通过历练度朔山获得新的断枝.)</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得神通:插柳成央
+从丹田神木上斩下一截大桃树之枝,会损耗些许寿元与灵气.[/color][/size]</EffectDesc>
+		<Spells></Spells>
+		<Magics>
+			<li>M1_CLCY</li>
+		</Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666003967神木代肢">
+		<DisplayName>神木代肢</DisplayName>
+		<Icon>res/Sprs/ui/icon_zaizao01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得神通:神木代肢
+以桃木代替目标损失的躯体,使其重获健康,并略微提高其灵气回复速度.[/color][/size]</EffectDesc>
+		<Spells></Spells>
+		<Magics>
+			<li>Magic_M1_SMDZ</li>
+		</Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666004328嫁接神术">
+		<DisplayName>嫁接神术</DisplayName>
+		<Icon>res/Sprs/ui/icon_dinglu01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得神通:嫁接神术\n夺舍一个目标且不会增加天谴,但会损失些许苦修。[/color][/size]</EffectDesc>
+		<Spells></Spells>
+		<Magics>
+			<li>Magic_M1_JJSS</li>
+		</Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666004202木乙真胎">
+		<DisplayName>木乙真胎</DisplayName>
+		<Icon>res/Sprs/ui/icon_tianxin01</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>(未实装,等待更新.)</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得神通:木乙真胎
+破碎金丹,肉身枯萎,将元神融入大桃树中重新孕育一年,随后蜕皮重生,重回凡胎,但获得先天木体,有种种玄妙.[/color][/size]</EffectDesc>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666006848度朔秘辛">
+		<DisplayName>度朔秘辛</DisplayName>
+		<Icon>res/Sprs/ui/icon_shentong</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>隐藏在功法开篇的一篇秘辛,似乎记录着一个失落的地点.要想获取这个信息必须先将其破解.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Mu</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]解锁地图:渡朔山[/color][/size]</EffectDesc>
+		<Secrets>
+			<li>1666177959</li>
+		</Secrets>
+		<Places>
+			<li>Place_DSS</li>
+		</Places>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1665999079万古长青">
+		<DisplayName>万古长青</DisplayName>
+		<Icon>res/Sprs/ui/icon_shenguo_qing</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>真我与神木心念相合,水乳交融.神木不灭,真我不朽,万寿无疆,无有尽时.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]长生不老![/color][/size]</EffectDesc>
+		<Modifier>效果1665999079万古长青</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666005460二玄心法">
+		<DisplayName>二玄心法</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>神荼和郁垒共创之心法,可与万物自然共鸣.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+600灵气上限(根本)
++600法宝灵气上限(根本)
+解锁与神植共鸣选项.[/color][/size]</EffectDesc>
+		<Modifier>效果1666005460二玄心法</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666002906剑灵化身1">
+		<DisplayName>心意剑合</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc>使法宝中诞生器灵,拥有自我意识,灵性十足,宛若自身分身.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+2法宝速度
++2法宝转向速度
+-20%法宝攻击间隔
++2御器等级(上限)[/color][/size]</EffectDesc>
+		<Modifier>效果1666002906剑灵化身1</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666005607神木辟邪">
+		<DisplayName>神木辟邪</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>大桃树有摄鬼涤魔之效,驱邪辟凶之能.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+15%机缘
++650%法宝威力
+不会做噩梦[/color][/size]</EffectDesc>
+		<Modifier>效果1666005607神木辟邪</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666003089度朔剑术">
+		<DisplayName>度朔剑术</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>13</Difficulty>
+		<Desc>来自度朔山的御剑秘法,专心祭炼一个法宝,使其可容纳巨量灵气,宛若自身分身.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]-1法宝上限,但不会低于1
++8000%法宝灵气上限[/color][/size]</EffectDesc>
+		<Modifier>效果1666003089度朔剑术</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能M1_37_1">
+		<DisplayName>度朔秘术</DisplayName>
+		<Icon>res/Sprs/ui/icon_yujian</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc>度朔剑术的大成秘法,可大幅提高法宝的灵气使用效率.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]+500%法宝威力
++100%法宝回灵倍率
++8000%法宝灵气上限[/color][/size]</EffectDesc>
+		<Modifier>效果M1_37_1</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="Esoterica_M1_MXST">
+		<DisplayName>弥想神通</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>心之所动,念之及至.坐忘弥想间,远可踏蓬莱神山与仙人同游,近可见山间细泉观仙鹤清饮.敛气归心,一屏一清台而已.</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+20心境
++20气感(突破上限)
++50%顿悟几率[/color][/size]</EffectDesc>
+		<Modifier>Modifiers_M1_MXST</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+	
+	<Esoterica Name="技能1666005210白水长生">
+		<DisplayName>白水长生</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>于神木新生中悟得之法,可延年益寿,百毒不侵.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+200寿元
++0.5内门伤势恢复能力
+不会生病[/color][/size]</EffectDesc>
+		<Modifier>效果1666005210白水长生</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666006601吐浊纳清">
+		<DisplayName>吐浊纳清</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>一种基础的呼吸法,可吐纳朝霞之精气代替食物,饮气清身,不食人间烟火.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+0.5饮气能力
++70灵气上限(根本)
+可传授[/color][/size]</EffectDesc>
+		<Modifier>效果1666006601吐浊纳清</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666006215太清醒目">
+		<DisplayName>太清醒目</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>洗去凡浊,开醒双目.可见阴邪,可驱凶孽.
+还可透过器台看见法宝内部灵气流动与细微变化,对炼器大有帮助.</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10%神识
++30%炼器成功率
++200%感知范围
++200%历练发现新地点速度[/color][/size]</EffectDesc>
+		<Modifier>效果1666006215太清醒目</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666004951道法自然">
+		<DisplayName>道法自然</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>人法地,地法天,天法道,道法自然.此术顺应自然,有万般奥妙.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]-20%术法灵气消耗(根本)
+-20最低舒适温度
+-50最低承受温度
++80最高舒适温度
++200最高承受温度[/color][/size]</EffectDesc>
+		<Modifier>效果1666004951道法自然</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666002352仙源道种">
+		<DisplayName>仙源道种</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc>丹田化作仙境,真我端坐于大桃树下.伴随着体内灵气周天运转,大桃树亦喷吐宝光,为自身提供海量仙灵气.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+500%修炼速度
++5000%灵气上限[/color][/size]</EffectDesc>
+		<Modifier>效果1666002352仙源道种</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="M1_GOD_10无上仙胎">
+		<DisplayName>无上仙胎</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>以仙灵气洗炼肉身,弥补先天不足,可大幅提高自身天资.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+10%五维[/color][/size]</EffectDesc>
+		<Modifier>M1_4_8</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能M1_38_1">
+		<DisplayName>无上仙胎</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>借仙灵气进化肉身,使凡胎蜕变,可大幅提高自身天资.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]+15%五维[/color][/size]</EffectDesc>
+		<Modifier>M1_38_1</Modifier>
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能1666003752枯木逢春">
+		<DisplayName>枯木逢春</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<Hide>2</Hide>
+		<StarLevel>2</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>度朔山桃木涤魔诀中记载有一种神荼自仙界带下的珍贵法术,可使枯石涌泉,源源不绝.</Desc>
+		<GLevel>God</GLevel>
+		<Element>Mu</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]+1000%法术威力
++1000%法术灵气消耗
+习得法术:枯木逢春
+可恢复所有己方人物的灵气值[/color][/size]</EffectDesc>
+		<Modifier>效果1666003752枯木逢春</Modifier>	
+		<Spells>
+			<li>M1_SF_KMFC</li>
+		</Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="M1_技能_BMJJ">
+		<DisplayName>百蔓交结</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<Hide>2</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>郁垒所创秘术,可催生出藤山蔓海围困并束缚敌人.</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得法术:百蔓交结
+在一段时间内大幅降低敌人的移动速度和法宝飞行速度.[/color][/size]</EffectDesc>
+		<Spells>
+			<li>M1_SF_NMJJ</li>
+		</Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+</List></Esotericas>

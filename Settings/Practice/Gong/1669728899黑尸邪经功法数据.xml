@@ -1,0 +1,161 @@
+<Gongs><List>
+	<Gong Name="功法1669728897黑尸邪经"> 
+		<DisplayName>黑尸邪经</DisplayName>
+		<Desc>太一门封藏禁术,随着太一门破灭而重见天日,乃至阴至邪之术,可将自身肉身炼做活尸,以养尸法祭炼,掌控诡厄神通.
+此经不走正道,以常法打坐修炼难有寸进,全靠吸取煞魂尸气获得修为,因此即便是天资低劣之人亦可修炼.
+但此经犯尽天忌,受尽天谴,天劫威力极大,稍有疏忽便将魂飞魄散.</Desc>
+		<SelectDesc>1.擅长以炼尸化魂之术获取修为,仅打坐则难有寸进.
+2.尸秽邪力可逆补先天不足,适合资质低劣之人修炼.
+3.受尽天谴,将遭受威力巨大的天劫.
+4.可自损己身,换来极强的法宝威力.</SelectDesc>
+		<FiveBaseNeed>4,4,4,4,4</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Tu</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>-1</Hide>
+		<Stages>
+
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>五鬼搬坟</DisplayName>
+				<Desc>吐纳尸气,自污己身,体表浮现点点尸斑.大成之时,体表分布五大尸斑,各成坟状,诡异至极.</Desc>
+				<Value>1000</Value>
+				<Necks>
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>七镇</DisplayName>
+						<Desc>运转周天,引导尸气游便全身,此消彼长下,使自身阳气离散,阴气渐盛.\n需以布条绑紧脑门心、背膛心、胸膛心窝、左右手板心、脚掌心七处,镇守七魄,方可保证生魄不受其损,灵智不受其失.[color=#D06508]\n此为自损之术,不会提高自身能力,还会使阴阳失衡,寿命大损,修炼速度亦会降低.[/color]</Desc>
+						<CostTime>50</CostTime>
+                        <SuccessChange>0.6</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<AddModifier>Base_T1_3_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>三御</DisplayName>
+						<Desc>阳气消散,浑身阴气渐渐沉寂,发黑,转化为沉沉死气.\n还需再将朱砂点至耳,鼻,口三处.守御三魂,期间不得张口说话.有此七镇三御,方能在肉身死败下保全七魄三魂,乃入非生非死之境.[color=#D06508]\n突破后将全面提高自身能力,但会导致肉身死败,若寿元过低,可能会立死当场.\n可将黄坟符贴于自身天庭以镇命.[/color]</Desc>
+						<CostTime>50</CostTime>
+                        <SuccessChange>0.6</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>Base_T1_3_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>死而不僵</DisplayName>
+				<Desc>死气大盛,四肢渐冷,面色青黑,目无片神.吐纳间,口鼻呼出皆为寒冷阴气,闭目时,胜似一具死尸.</Desc>
+				<Value>2000</Value>
+				<Necks>
+					<Neck Location="0.55" Kind="Chance">
+						<DisplayName>炼己</DisplayName>
+						<Desc>以养尸之法炼化己身,引导尸气化入经脉肺腑中,运功相辅,互相适应,转化为黑尸之体.过程中绝不许生人靠近,若有半点生人阳气,便有"惊尸","诈尸"之险.[color=#D06508]\n突破后将彻底化作半生半死,半人半鬼之身,寿元将不再流逝,但行将就木,移动速度将大幅降低.[/color]</Desc>
+						<CostTime>50</CostTime>
+                        <SuccessChange>0.5</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>Base_T1_6_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>成丹</DisplayName>
+						<Desc>将经脉肺腑中的尸气汇入丹田,凝聚尸丹.[color=#D06508]\n突破后将全面提高自身能力.[/color]</Desc>
+						<AddModifier>Base_T1_6_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>百邪入体</DisplayName>
+				<Desc>尸丹森森,悬于丹田中缓缓旋转,不时有鬼面浮现其上,痛苦挣扎.\n自身邪功已入化境,口鼻间呼出一团黑气便可使金石腐朽,草木枯萎.致使人鬼皆惧,莫敢靠近.</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>棺柩</DisplayName>
+						<Desc>将死气凝聚成丝,层层包裹尸丹,抽丝成茧,以作棺柩,逐渐陷入沉寂.[color=#D06508]\n金丹入柩,无法操控,期间能力略有降低.[/color]</Desc>
+						<CostTime>50</CostTime>
+                        <SuccessChange>0.4</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>Base_T1_9_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>尸胎</DisplayName>
+						<Desc>丹茧轻颤,裂缝渐生,一只苍白枯手自其中猛然探出,丹茧随之尽碎.一眼眶漆黑空洞的无目尸人缓缓升起.垂立灵台中,正是尸鬼元神.[color=#D06508]\n尸鬼元神蕴含不可思议之灾厄诡力,能全面提高自身能力.[/color]</Desc>
+						<CostTime>50</CostTime>
+                        <SuccessChange>0.4</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>Base_T1_9_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage4" Level="10">
+				<DisplayName>无目恶胎</DisplayName>
+				<Desc>尸鬼元神垂立灵台中,眼眶空洞,似死非生,毫无动静与生机.万千恐怖与诡异皆渊藏于死寂的外表之下.</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>死祭</DisplayName>
+						<Desc>炼尸抽魂,以无数生魄祭炼尸鬼元神,蕴生厄道诡力,掌获大不详神通.[color=#D06508]\n此举极伤天和,将大幅提高天谴,但会全面提高自身能力.[/color]</Desc>
+						<CostTime>50</CostTime>
+                        <SuccessChange>0.3</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>Base_T1_10_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>厄种</DisplayName>
+						<Desc>将尸鬼元神转化为厄种,死气弥漫,厄力散发,以此为源.所有诡异与不详都在暗中扩散萌芽,隐隐蛰伏,酝酿恐怖.[color=#D06508]\n蛰伏待变,不会立即提高自身能力.[/color]</Desc>
+						<CostTime>50</CostTime>
+                        <SuccessChange>0.3</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage5" Level="12">
+				<DisplayName>黑尸染道</DisplayName>
+				<Desc>尸秽之息最为诡秘,冥冥之中已污天道.自此之后,尸可生鬼,鬼可开智,漫漫阴气自世间蒸腾,向南汇聚,最终聚集自身上方,自尸鬼元神天灵盖灌注其中,带来渊源不绝的邪秽力量.</Desc>
+				<Value>2500000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>谋道</DisplayName>
+						<Desc>劫雷降临,为谋取天道,需以无上法力将劫雷镇压捕获,锁于丹田中.黑息弥漫,以污其源,日夜祭炼,留待将来大用.[color=#D06508]\n此术犯尽天忌,受尽天谴,雷劫威力极大,需小心应对.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<ThunderValue>500000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.8" Kind="Thunder">
+						<DisplayName>源祖</DisplayName>
+						<Desc>劫雷已完全炼化,激发浑身厄力引诱天劫降临.击退天劫后,将丹田劫雷放出,借以开道,逆达天路,趁劫云未散之际将所有恐怖与不详漫入九重天,直污天道,使自身成为世间一切恐怖与不详的源头,化身诸天禁忌,掌控不世神通.[color=#D06508]\n此术犯尽天忌,受尽天谴,雷劫威力极大,需小心应对.\n突破后将全面提高自身能力.[/color]</Desc>
+						<ThunderValue>650000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>Base_T1_12_2</AddModifier>
+					</Neck>
+					
+					<Neck Location="1" Kind="God">
+						<DisplayName>生魔</DisplayName>
+						<Desc>厄道诡力已至极境,凡界斥力也愈加明显,但仙界之门毫无动静,却有另一界面传来召唤,是时候飞升魔界了.[color=#D06508]\n此术犯尽天忌,受尽天谴,雷劫威力极大,需小心应对.[/color]</Desc>
+						<ThunderValue>800000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>Base_T1_12_3</AddModifier>
+					</Neck>
+					
+				</Necks>
+			</Stage>
+
+
+		</Stages>
+	</Gong>
+</List></Gongs>

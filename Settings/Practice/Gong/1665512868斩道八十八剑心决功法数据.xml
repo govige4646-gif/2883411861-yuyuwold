@@ -1,0 +1,176 @@
+<Gongs><List>
+	<Gong Name="功法1665512866斩道八十八剑心决"> 
+		<DisplayName>斩道八十八剑心决</DisplayName>
+		<Desc>原名黑山斩道诀，黑山大妖金猊所创之法。
+金猊早年满门被害，为了复仇无所不用其极，因此所创此法极其刚猛霸道，虽然强大，但容易损伤自身，亏损寿元。
+后金猊与仇敌宁王决战，金猊战败，宁王也道基龟裂，生命垂危。
+绝境之地，宁王将金猊夺舍。此法也被其与自身所学融合修改，并命名为斩道八十八剑心决。
+此法本为妖修之法，在宁王改进下，此法已可被人类修炼，但依然只有妖修才能发挥全部效果。</Desc>
+		<SelectDesc>1.擅长争斗但不擅炼丹。
+2.前半段由金猊所创,刚猛凶煞，容易亏损寿元，但会获得极强战斗力。
+3.后半段由宁王所续,有所缓和,着重于蕴养真骨，将获得寿元反哺与大量灵气提升。
+4.只有妖修才能发挥全部威力。
+是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>3,8,-1,6,-1</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Jin</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>-1</Hide>
+		<Stages>
+
+			<Stage Name="Stage1" Level="2">
+				<DisplayName>胎骨</DisplayName>
+				<Desc>开发妖骨中潜能，若是人类修士修炼，只能开发人骨，效果会降低。</Desc>
+				<Value>1200</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>淬体</DisplayName>
+						<Desc>强化肉身根基，以承载根骨潜能.[color=#D06508]\n根骨越高，需要的肉身强度也越高,因而越难突破。\n此境界着重强化肉身根基,因此突破后不会提高战斗力.[/color]</Desc>
+						<CostTime>100</CostTime>
+                        <SuccessChange>Physique_2_3_1</SuccessChange>
+						<FailedChangeAdd>0.05</FailedChangeAdd>
+						<AddModifier>J1_Qi_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>锻骨</DisplayName>
+						<Desc>百锻自身妖骨，激发其中潜能。此法十分刚猛，会损耗寿元，还须配服接骨膏以免伤及根本。[color=#D06508]\n突破后会显著提高御器能力，但本该提升的寿元也都被损耗。[/color]</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>0.5</SuccessChange>
+						<ResourceCost>
+							<Resource kind="Age" value="5"/>
+						</ResourceCost>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<AddModifier>J1_Qi_2</AddModifier>
+						<ItemCost>
+							<Item name="Item_Plaster" value="5"/>
+						</ItemCost>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			
+			<Stage Name="Stage2" Level="5">
+				<DisplayName>神炼</DisplayName>
+				<Desc>将大妖之凶气与灵气融汇并提炼成为妖灵气，注入五脏六腑与四肢百骸，此过程十分漫长。且若是人类修士修炼，凶气不足，效果会降低。</Desc>
+				<Value>6000</Value>
+				<Necks>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>灌盈</DisplayName>
+						<Desc>妖灵气汇聚全身，无有空亏，突破水到渠成。[color=#D06508]\n此境界进展扎实，无求成速进之举，因而不会损耗寿元。\n根基稳固，将来妙用无穷。\n所修妖灵气对于提高法宝威力亦大有帮助.[/color]</Desc>
+						<CostTime>10</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>J1_Dan1_1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			
+			<Stage Name="Stage3" Level="6">
+				<DisplayName>聚元</DisplayName>
+				<Desc>将全身妖灵气汇入丹田，为结丹做准备</Desc>
+				<Value>2000</Value>
+				<Necks>
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>凝结</DisplayName>
+						<Desc>将妖灵气汇入丹田，但妖丹未成前,调用灵气时需先从丹田抽出,再注入四肢百骸,会略显不顺。[color=#D06508]\n突破后,在铸成妖丹前灵气都将略微受阻。[/color]</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>0.4</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<AddModifier>J1_Dan1_2</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>妖丹</DisplayName>
+						<Desc>将丹田妖灵气凝结成凶煞妖丹。人类修士只能凝结普通煞丹，因为缺少大凶妖气，效果会降低。[color=#D06508]\n凶煞之性过强，突破后本该提升的寿元将被其折损。[/color]</Desc>
+						<AddModifier>J1_Dan1_3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage4" Level="8">
+				<DisplayName>化凶</DisplayName>
+				<Desc>妖丹已成,锋芒毕露，威势摄人，见者无不震怖，不战便可屈敌。</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>狮性</DisplayName>
+						<Desc>此瓶颈突破所需时间极长，但绝不能半途而废，一旦失败会有性命之危。须有一往无前之狮性方能突破。</Desc>
+						<CostTime>3000</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<Damages>
+							<li Part="Meridian"  Name="ZhenQiYiShangYanZhong" Rate="1"/>
+						</Damages>
+						<AddModifier>J1_Qi_2</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>劫炼</DisplayName>
+						<Desc>凶气过盛,必引天劫灭杀.但若反过来利用劫雷淬炼出唯一真骨,便能更进一步。[color=#D06508]\n此法太过激进，会损耗寿元，且突破后的寿元也将被其折损。[/color]</Desc>
+						<ThunderValue>35000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<ResourceCost>
+							<Resource kind="Age" value="50"/>
+						</ResourceCost>
+						<AddModifier>J1_9_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage5" Level="10">
+				<DisplayName>真骨</DisplayName>
+				<Desc>根骨在天雷洗练中升华,脊椎骨更是脱变为唯一真骨,宛若一条大龙盘踞肉身中央,有不可思议之伟力.</Desc>
+				<Value>500000</Value>
+				<Necks>
+					<Neck Location="0.7" Kind="Thunder">
+						<DisplayName>斩道</DisplayName>
+						<Desc>再战天劫,登临九重天,以不世法力斩下天道碎片,铭刻与自身真骨中,获得天道神力.[color=#D06508]\n在真骨中铭刻时虽会折损大量寿元，但铭刻完毕后，天道碎片便会反哺，将会有莫大好处。\n此境界雷劫十分凶险,务必小心。[/color]</Desc>
+						<ThunderValue>100000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<ResourceCost>
+							<Resource kind="Age" value="120"/>
+						</ResourceCost>
+						<AddModifier>J1_10_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>合道</DisplayName>
+						<Desc>真骨刻有天道,有道音轻鸣,仙气环绕,带动肉身向圣体转化,妙力无穷.[color=#D06508]\n真骨蕴养下，肉身合道，突破将无任何瓶颈.且十分亲和灵气，寿元也会有大幅提升。[/color]</Desc>
+						<CostTime>5</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>J1_10_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage6" Level="12">
+				<DisplayName>成圣</DisplayName>
+				<Desc>真骨璀璨,灵光流淌,宛若擎天之玉柱,撑起圣体寰宇.</Desc>
+				<Value>3000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>登临</DisplayName>
+						<Desc>仙乐已至,仙门可开,随时可渡劫飞升.[color=#D06508]\n真骨刻有天道,肉身带有圣性,与天道共鸣,会大幅降低雷劫强度,渡过此劫应该是轻而易举。[/color]</Desc>
+						<ThunderValue>200000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>J1_10_1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+		</Stages>
+	</Gong>
+</List></Gongs>

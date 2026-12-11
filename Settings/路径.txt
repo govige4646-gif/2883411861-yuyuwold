@@ -1,0 +1,10 @@
+技能数据:Settings\Esoterica
+技能效果:Settings\Modifiers
+功法加成:Settings\Modifiers
+损伤效果:Npc\Damages
+战斗技能效果:Settings\Practice\Fight\FightSkillTemplate
+功法数据:Settings\Practice\Gong
+神通数据:Settings\Practice\Magic
+随机功法:Settings\Practice\RandomGong
+功法技能树:Settings\Practice\Tree
+突破概率:Settings\Property

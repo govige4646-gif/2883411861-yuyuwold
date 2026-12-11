@@ -1,0 +1,74 @@
+﻿<Properties><List>
+
+	<Property Name="YQ_1_1_1">
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>	
+		
+		<Properties>
+			<li Name="NutritionWaterAutoRecover" Weight="30"/>
+			<li Name="NutritionConsumeConstant" Weight="-30"/>
+		</Properties>
+	</Property>
+	
+	<Property Name="DH_1_1_1">
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>	
+		
+		<Properties>
+			<li Name="AbilityLvAddV" Weight="0.04"/>
+		</Properties>
+	</Property>
+	
+	<Property Name="YY_1_1_1">
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>	
+		
+		<Skills>
+			<li Name="Art" Weight="1" Addion="0.10"/>
+		</Skills>
+	</Property>
+	
+	<Property Name="XJWD_1_1_1">
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>	
+		
+		<Properties>
+			<li Name="SpeedOfMindStateCoefficient" Weight="-2.3" Base="0.5" Addion="17"/>
+		</Properties>
+	</Property>
+	
+	<Property Name="YS_1_1_1">
+		<BaseValue>0.04</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>	
+		
+		<Properties>
+			<li Name="ArtRateValue" Weight="0.5"/>
+		</Properties>
+	</Property>
+	
+	<Property Name="YY_1_1_2">
+		<BaseValue>0.05</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>	
+		
+		<Skills>
+			<li Name="Art" Weight="1" Addion="0.10"/>
+		</Skills>
+	</Property>
+	
+	<Property Name="YS_1_1_2">
+		<BaseValue>0.02</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>	
+		
+		<Properties>
+			<li Name="ArtRateValue" Weight="0.5"/>
+		</Properties>
+	</Property>
+	
+</List></Properties>

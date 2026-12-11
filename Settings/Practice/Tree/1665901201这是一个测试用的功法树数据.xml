@@ -1,0 +1,75 @@
+<SkillTree><List>
+	<Node Name="序列30" Gong="功法1665901199这是一个测试用的功法">
+		<Esoterica>技能测试</Esoterica>
+		<DisplayName>测试技能</DisplayName>
+		<Level>Qi</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="序列0" Gong="功法1665901199这是一个测试用的功法">
+		<Esoterica>text测试能力超级修炼</Esoterica>
+		<DisplayName>超级修炼</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列31" Gong="功法1665901199这是一个测试用的功法">
+		<Esoterica>Gong2_Esoterica_4</Esoterica>
+		<DisplayName>上清先天真焰</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列32" Gong="功法1665901199这是一个测试用的功法">
+		<Esoterica>Gong3_Esoterica_19</Esoterica>
+		<DisplayName>分字诀</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列33" Gong="功法1665901199这是一个测试用的功法">
+		<Esoterica>Gong4_Esoterica_3</Esoterica>
+		<DisplayName>回光诀</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列34" Gong="功法1665901199这是一个测试用的功法">
+		<Esoterica>Gong3_Esoterica_6</Esoterica>
+		<DisplayName>心剑交感</DisplayName>
+		<Level>God2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+</List></SkillTree>

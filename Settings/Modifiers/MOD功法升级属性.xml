@@ -1,0 +1,1130 @@
+<ModifierDefs><List>
+
+     //J1 斩道八十八剑心诀//
+
+	<Modifier Name="J1_Qi_1" Type="Normal">
+		<DisplayName>Qi_1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="5"/>
+
+			<li Name="ToleranceTMin" AddV="-15"/>
+			<li Name="ToleranceTMax" AddV="60"/>
+
+			<li Name="NutritionConsumeConstant" AddP="1"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="J1_Qi_2" Type="Normal">
+		<DisplayName>Qi_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="2.5"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="0.5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="0.5"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+			
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="J1_Dan1_1" Type="Normal">
+		<DisplayName>Dan1_1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="30"/>
+			<li Name="NpcLingMaxValue" BAddP="0.1"/>			
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="0.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="0.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="J1_Dan1_2" Type="Normal">
+		<DisplayName>Dan1_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="-0.5"/>
+		</Properties>
+	</Modifier> 
+	
+	
+	<Modifier Name="J1_Dan1_3" Type="Normal">
+		<DisplayName>Dan1_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="6.5"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+		</Properties>
+	</Modifier> 
+	
+	
+	<Modifier Name="J1_9_2" Type="Normal">
+		<DisplayName>J1_9_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="8"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="8"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="8"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.2"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="80"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+			<li Name="NutritionWaterAutoRecover" AddV="0.8"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.25"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="J1_10_1" Type="Normal">
+		<DisplayName>Gong_Thunder2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="5"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.3"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="J1_10_2" Type="Normal">
+		<DisplayName>Gong_Thunder2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+		    <li Name="MaxAge" AddV="300"/>
+			<li Name="NpcLingMaxValue" AddP="25"/>
+			<li Name="NpcLingMaxValue" AddV="250000"/>
+			
+			<li Name="ToleranceTMin" AddV="-40"/>
+			<li Name="ToleranceTMax" AddV="200"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.25"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="6"/>
+			<li Name="NutritionWaterAutoRecover" AddV="1.6"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.15"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="J1_12_1" Type="Normal">
+		<DisplayName>Gong_Thunder3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="180"/>
+			<li Name="NpcLingMaxValue" AddP="40"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="15"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="15"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="15"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			
+			<li Name="ToleranceTMin" AddV="-45"/>
+			<li Name="ToleranceTMax" AddV="550"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.3"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+
+			<li Name="NutritionConsumeConstant" AddP="10"/>
+			<li Name="NutritionWaterAutoRecover" AddV="10"/>
+			<li Name="WaterConsumeConstant" AddV="-10"/>
+		</Properties>
+	</Modifier>
+	
+	//度朔山桃木涤魔诀 M1//命名规则:编号_大境界等级_小境界排序
+	<Modifier Name="M1_2_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="10"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="60"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_2_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="1"/>
+			<li Name="LingAbsorbSpeed" AddP="1.3"/>
+            <li Name="WorldMapFlySpeedAddP" AddV="0.5"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_3_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="1.3"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="2"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_3_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="5"/>
+
+			<li Name="NpcFight_FabaoPowerAddP" AddP="0.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="0.5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="0.5"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="1"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="1"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_4_1" Type="Normal">
+		<DisplayName>Gong_Gold</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MindStateBaseValue" AddV="8"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_4_2" Type="Normal">
+		<DisplayName>Gong_Gold</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="40"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_6_1" Type="Normal">
+		<DisplayName>Gong_Gold</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NutritionWaterAutoRecover" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	
+	
+	<Modifier Name="M1_6_2" Type="Normal">
+		<DisplayName>Gong_Gold</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="20"/>
+			<li Name="NpcLingMaxValue" AddP="4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="4"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="4"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="80"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="1.5"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_8_1" Type="Normal">
+		<DisplayName>Gong_Thunder1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="6"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="6"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_8_2" Type="Normal">
+		<DisplayName>Gong_Thunder1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="14"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="7"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="9"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="12"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.2"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="10"/>
+			
+			<li Name="ToleranceTMin" AddV="-40"/>
+			<li Name="ToleranceTMax" AddV="180"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="3"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="1.2"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.25"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_10_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="50"/>
+			<li Name="NpcLingMaxValue" AddP="10"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="6"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="6"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="80"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+
+			<li Name="PracticeFoodRecoveryConstant" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_10_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="200"/>
+			<li Name="NpcLingMaxValue" AddP="24"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="12"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="20"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="30"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.3"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="18"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="18"/>
+			
+			<li Name="ToleranceTMin" AddV="-60"/>
+			<li Name="ToleranceTMax" AddV="300"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.30"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.12"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="4"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddP="6"/>
+			<li Name="NutritionWaterAutoRecover" AddV="1.6"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.15"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="M1_12_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="240"/>
+			<li Name="NpcLingMaxValue" AddP="50"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="15"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="20"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="40"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="25"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="25"/>
+			
+			<li Name="ToleranceTMin" AddV="-45"/>
+			<li Name="ToleranceTMax" AddV="550"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.3"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="6"/>
+			
+
+			<li Name="NutritionConsumeConstant" AddP="10"/>
+			<li Name="NutritionWaterAutoRecover" AddV="10"/>
+			<li Name="WaterConsumeConstant" AddV="-10"/>
+		</Properties>
+	</Modifier>
+
+	//春江花月潇湘曲
+
+	<Modifier Name="Base_S1_2_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="30"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_2_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="15"/>
+			<li Name="NpcLingMaxValue" AddP="2.5"/>
+			<li Name="LingAbsorbSpeed" AddP="2.5"/>
+
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+
+
+			<li Name="ToleranceTMin" AddV="-30"/>
+			<li Name="ToleranceTMax" AddV="30"/>
+
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.1"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+
+			<li Name="NutritionConsumeConstant" AddP="1"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_4_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="5"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_4_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="1"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_6_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_6_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="45"/>
+			<li Name="NpcLingMaxValue" AddP="6"/>
+			<li Name="LingAbsorbSpeed" AddP="6"/>
+
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+
+			<li Name="NpcFight_SpellPowerAddP" AddP="5"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="5"/>
+
+			<li Name="ToleranceTMin" AddV="-40"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+
+
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_8_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_8_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="90"/>
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			<li Name="LingAbsorbSpeed" AddP="12"/>
+
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.2"/>
+
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="10"/>
+
+			<li Name="ToleranceTMin" AddV="-60"/>
+			<li Name="ToleranceTMax" AddV="60"/>
+
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.2"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.8"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.25"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_10_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="80"/>
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			<li Name="LingAbsorbSpeed" AddP="12"/>
+
+			<li Name="ToleranceTMin" AddV="-90"/>
+			<li Name="ToleranceTMax" AddV="90"/>
+
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+
+			<li Name="NutritionConsumeConstant" AddP="6"/>
+			<li Name="NutritionWaterAutoRecover" AddV="1.6"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.15"/>
+
+			<li Name="BaseEmotionAddV" AddV="-80"/>
+			
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_10_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="80"/>
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			<li Name="LingAbsorbSpeed" AddP="12"/>
+
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.3"/>
+
+			<li Name="NpcFight_SpellPowerAddP" AddP="20"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="20"/>
+
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+
+			<li Name="BaseEmotionAddV" AddV="80"/>
+
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Base_S1_12_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="180"/>
+			<li Name="NpcLingMaxValue" AddP="40"/>
+
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+
+			<li Name="NpcFight_SpellPowerAddP" AddP="25"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="25"/>
+
+			<li Name="ToleranceTMin" AddV="-120"/>
+			<li Name="ToleranceTMax" AddV="120"/>
+
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.3"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+
+			<li Name="NutritionConsumeConstant" AddP="10"/>
+			<li Name="NutritionWaterAutoRecover" AddV="10"/>
+			<li Name="WaterConsumeConstant" AddV="-10"/>
+		</Properties>
+	</Modifier>
+	
+	//焚道童子逆天神功
+	
+	<Modifier Name="Base_M1_3_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="10"/>
+			
+			<li Name="MindStateBaseValue" AddV="-5"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="0.75"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="0.75"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="0.75"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+
+			<li Name="ToleranceTMin" AddV="-15"/>
+			<li Name="ToleranceTMax" AddV="60"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="1"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Base_M1_6_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="LingAbsorbSpeed" BAddP="0.1"/>
+			<li Name="MindStateBaseValue" AddV="-5"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Base_M1_6_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="30"/>
+			<li Name="NpcLingMaxValue" AddP="2"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.5"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="12"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="12"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="80"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Base_M1_9_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MindStateBaseValue" AddV="-10"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Base_M1_9_2B" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" BAddP="-0.05"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Base_M1_9_3" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="60"/>
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.2"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="12"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="12"/>
+			
+			<li Name="ToleranceTMin" AddV="-30"/>
+			<li Name="ToleranceTMax" AddV="120"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.8"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.25"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Base_M1_12_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="15"/>
+			<li Name="LingAbsorbSpeed" AddP="15"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Base_M1_12_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="120"/>
+			
+			<li Name="MindStateBaseValue" AddV="-15"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="6"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.3"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="25"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="25"/>
+			
+			<li Name="ToleranceTMin" AddV="-40"/>
+			<li Name="ToleranceTMax" AddV="200"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.25"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="3"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddP="6"/>
+			<li Name="NutritionWaterAutoRecover" AddV="1.6"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.15"/>
+		</Properties>
+	</Modifier> 
+	
+		<Modifier Name="Base_M1_12_3" Type="Normal">
+		<DisplayName></DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="180"/>
+			<li Name="NpcLingMaxValue" AddP="40"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="8"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="8"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="8"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="30"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="30"/>
+			
+			<li Name="ToleranceTMin" AddV="-45"/>
+			<li Name="ToleranceTMax" AddV="550"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.3"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			
+
+			<li Name="NutritionConsumeConstant" AddP="10"/>
+			<li Name="NutritionWaterAutoRecover" AddV="10"/>
+			<li Name="WaterConsumeConstant" AddV="-10"/>
+		</Properties>
+	</Modifier>
+	
+	//黑尸邪经
+	//结丹
+	<Modifier Name="Base_T1_3_1" Type="Normal">
+		<DisplayName>Gong_Qi</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="-20"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" BAddP="-0.6"/>
+		</Properties>
+	</Modifier> 
+	
+	
+	<Modifier Name="Base_T1_3_2" Type="Normal">
+		<DisplayName>Gong_Qi</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="-50"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" BAddP="-0.3"/>
+			<li Name="NpcLingMaxValue" AddP="2.5"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.07"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+			
+
+			<li Name="ToleranceTMin" AddV="-15"/>
+			<li Name="ToleranceTMax" AddV="10"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="1"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.2"/>
+			
+			<li Name="GodPenaltyAddV" AddV="5"/>
+		</Properties>
+	</Modifier> 
+	
+//金丹
+	<Modifier Name="Base_T1_6_1" Type="Normal">
+		<DisplayName>Gong_Gold</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="30"/>
+			<li Name="AgeCostSpeed" BAddP="-1"/>
+			<li Name="MoveSpeed" AddP="-0.5"/>
+		</Properties>
+	</Modifier> 
+
+
+	<Modifier Name="Base_T1_6_2" Type="Normal">
+		<DisplayName>Gong_Gold</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="30"/>
+			<li Name="NpcLingMaxValue" AddP="6"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.5"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.15"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="20"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+			
+			<li Name="GodPenaltyAddV" AddV="5"/>
+		</Properties>
+	</Modifier> 
+	
+	
+	
+	
+	//元神1
+	
+	<Modifier Name="Base_T1_9_1" Type="Normal">
+		<DisplayName>Gong_Thunder1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="-4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="-2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="-1"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="-1"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="-0.05"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="-2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="-2"/>
+
+		</Properties>
+	</Modifier> 
+	
+	
+	<Modifier Name="Base_T1_9_2" Type="Normal">
+		<DisplayName>Gong_Thunder1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="60"/>
+			<li Name="NpcLingMaxValue" AddP="15"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="8"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="5"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.25"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			
+			<li Name="ToleranceTMin" AddV="-30"/>
+			<li Name="ToleranceTMax" AddV="30"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.8"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.25"/>
+			
+			<li Name="GodPenaltyAddV" AddV="10"/>
+		</Properties>
+	</Modifier> 
+	
+	//元神2
+	<Modifier Name="Base_T1_10_1" Type="Normal">
+		<DisplayName>Gong_Thunder2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="120"/>
+			<li Name="NpcLingMaxValue" AddP="20"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="15"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="5"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.35"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="15"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="15"/>
+			
+			<li Name="ToleranceTMin" AddV="-40"/>
+			<li Name="ToleranceTMax" AddV="30"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.25"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="3"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddP="6"/>
+			<li Name="NutritionWaterAutoRecover" AddV="1.6"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.15"/>
+			
+			<li Name="GodPenaltyAddV" AddV="20"/>
+		</Properties>
+	</Modifier> 
+	
+		//人仙  性价比=随缘
+	<Modifier Name="Base_T1_12_2" Type="Normal">
+		<DisplayName>Gong_Thunder3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="90"/>
+			<li Name="NpcLingMaxValue" AddP="10"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="8"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="10"/>
+			
+			<li Name="ToleranceTMin" AddV="-45"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.1"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.05"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+			
+
+			<li Name="NutritionConsumeConstant" AddP="2"/>
+			<li Name="NutritionWaterAutoRecover" AddV="2"/>
+			<li Name="WaterConsumeConstant" AddV="-2"/>
+			
+			<li Name="GodPenaltyAddV" AddV="10"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Base_T1_12_3" Type="Normal">
+		<DisplayName>Gong_Thunder3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="90"/>
+			<li Name="NpcLingMaxValue" AddP="30"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="15"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.3"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="10"/>
+			
+			<li Name="ToleranceTMin" AddV="-45"/>
+			<li Name="ToleranceTMax" AddV="50"/>
+			
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.2"/>
+			
+			<li Name="DanMake_SuccessRateAddV" AddV="0.05"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="4"/>
+			
+
+			<li Name="NutritionConsumeConstant" AddP="8"/>
+			<li Name="NutritionWaterAutoRecover" AddV="8"/>
+			<li Name="WaterConsumeConstant" AddV="-8"/>
+			
+			<li Name="GodPenaltyAddV" AddV="10"/>
+		</Properties>
+	</Modifier>
+	
+
+</List></ModifierDefs>

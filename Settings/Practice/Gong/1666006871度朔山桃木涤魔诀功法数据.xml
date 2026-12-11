@@ -1,0 +1,209 @@
+<Gongs><List>
+	<Gong Name="功法1666006869度朔山桃木涤魔诀"> 
+		<DisplayName>度朔山桃木涤魔诀</DisplayName>
+		<Desc>“沧海之中，有度朔之山，上有大桃木，其屈蟠三千里，其枝间东北曰鬼门，万鬼所出入也”
+上古大能神荼和郁垒居于度朔山上看守大桃树,镇万鬼出入之门,二人长年观想神木,联手创下此法.此法将道基化做度朔神山,孕育神木,可驱邪辟凶,有造化万物,开天辟地之能.
+此术须以大桃树之枝为种方能修炼,厚积薄发.前期培育神木,进展缓慢.但后期开枝散叶后将获得无穷妙力.</Desc>
+		<SelectDesc>1.须有大桃树之枝才能进入结丹期
+2.前期进展缓慢,且大桃树需要天才地宝的浇灌才能生长.
+3.后期在灵气上限,神通数量上都有优势.
+4.擅长操控一个拥有超高灵气的法宝对敌
+5.对炼丹炼器,术法也均有涉猎
+是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>7,-1,2,5,6</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Mu</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>-1</Hide>
+		<Stages>
+
+			<Stage Name="Stage1" Level="2">
+				<DisplayName>浊清</DisplayName>
+				<Desc>饮气辟谷,不食人间烟火,以洗涤肉身浊气,使身心空明,方可供养神树.</Desc>
+				<Value>1000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>涤气</DisplayName>
+						<Desc>吐纳朝霞精气,辅以芝草泡澡,洗涤肉身,排去体内浊质.[color=#D06508]\n只要做全准备此突破便不会失败。\n芝草洗身,可延年益寿,水火不侵.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_GanodermaLucidum"/>
+						</ItemCost>
+						<CostTime>100</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>M1_2_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>养灵</DisplayName>
+						<Desc>辟五谷,绝荤食,服用精草,使肉身带有灵性.[color=#D06508]\n此境界需禁凡食方可突破,不可沾染半点人间烟火,可准备辟谷丹或饮气神通。\n此举可使肉身更加亲和灵气.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_MagicHerb"/>
+						</ItemCost>
+						<CostTime>200</CostTime>
+						<SuccessChange>YQ_1_1_1</SuccessChange>
+						<FailedChangeAdd>YQ_1_1_1</FailedChangeAdd>
+						<AddModifier>M1_2_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="3">
+				<DisplayName>灵身</DisplayName>
+				<Desc>宝体晶莹,双瞳偶有神光闪过,是为灵身小成之兆.</Desc>
+				<Value>1000</Value>
+				<Necks>
+					<Neck Location="0.7" Kind="Chance">
+						<DisplayName>开辟</DisplayName>
+						<Desc>与丹田中,道基之上开辟一方净土,以植神木.[color=#D06508]\n此境界需反复尝试方可突破。\n丹田开辟后,需要消耗额外的营养用以维持,但也能容纳更多的灵气.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.25</FailedChangeAdd>
+						<AddModifier>M1_3_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>合木</DisplayName>
+						<Desc>将大桃树之之枝置入丹田净土中,灵念交汇,可获神木妙力,有斩邪辟凶之能.[color=#D06508]\n此境界突破不会失败,需要消耗一个大桃树断枝。\n此大境界突破后的战力提升较少,但厚积薄发,将来必会收获更多.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_PeachTreeDZ"/>
+						</ItemCost>
+						<CostTime>50</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>M1_3_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage3" Level="4">
+				<DisplayName>道种</DisplayName>
+				<Desc>日夜祭炼大桃树断枝,使其重获灵性,并反哺自身.</Desc>
+				<Value>3500</Value>
+				<Necks>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>观想</DisplayName>
+						<Desc>观想神木,坐忘空我,寻其真道.[color=#D06508]\n此境界神识越低,越难突破。\n坐忘冥想可提高心境.[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<FailedChangeAdd>Perception_1_5_25</FailedChangeAdd>
+						<AddModifier>M1_4_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>白泉</DisplayName>
+						<Desc>以长生泉浇灌神木断枝,辅以大桃树之同脉真诀蕴养,使其重新焕发生机.[color=#D06508]\n多次浇灌可大幅提高成功率,若一次不成,可再试一次。\n长生泉也会哺及自身,突破后可提高寿元.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_LifeStream"/>
+						</ItemCost>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.3</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+						<AddModifier>M1_4_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="6">
+				<DisplayName>苗胎</DisplayName>
+				<Desc>大桃树重生绿芽,悬浮于丹田净土上,道法自然,玄妙非常.</Desc>
+				<Value>3500</Value>
+				<Necks>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>交感</DisplayName>
+						<Desc>平心静气,与其念合,灵识与新生绿芽交感,产生共鸣.[color=#D06508]\n此境界神识越低,越难突破。\n与神木交感,为将来丹木一体做铺垫,且能略微提高饮气效率.[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<FailedChangeAdd>Perception_1_5_25</FailedChangeAdd>
+						<AddModifier>M1_6_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>道种</DisplayName>
+						<Desc>万千灵气汇聚桃树底部,丹木一体,成就神木种丹.[color=#D06508]\n金丹将结在神木根部,作为神木养料,因而无法为自身提供太多帮助.但神木的生长速度会大幅提高,收获之日即将到来.[/color]</Desc>
+						<AddModifier>M1_6_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage5" Level="8">
+				<DisplayName>清泉</DisplayName>
+				<Desc>桃树生根,坐落金丹之上,茁壮成长.金丹涌出潺潺流水.化作灵泉,滋养神木.</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>复苏</DisplayName>
+						<Desc>以地母灵液浇灌桃树,在真决催动下,使其抽枝生芽,神光绽放,重获新生.\n桃木之顶还将生出一花苞,静待花开.[color=#D06508]\n多次浇灌可大幅提高成功率,若一次不成,可再试一次。\n地母灵液也会哺及自身,突破后可提高灵气上限.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_EarthEssence"/>
+						</ItemCost>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.4</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+						<AddModifier>M1_8_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>真我</DisplayName>
+						<Desc>花期已至,日夜以真决将其催动.\n花苞绽放,宝光自天灵盖直冲云霄,元神升于其中,晶莹剔透,宝相端严,是谓真我.[color=#D06508]\n此突破需连续催动真决二十四个时辰方可成功。\n此乃收获之日!将大幅提高自身能力.[/color]</Desc>
+						<CostTime>1200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>M1_8_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage6" Level="10">
+				<DisplayName>桃源</DisplayName>
+				<Desc>内视己身,可见一庞大桃树被云海环绕,丹田净土已然化作一方世外桃源.</Desc>
+				<Value>4000000</Value>
+				<Necks>
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>长春</DisplayName>
+						<Desc>大桃树停止生长,似乎陷入了某种瓶颈,将先天木灵作为养料,应该可以促使其继续进化.[color=#D06508]\n多次给养可大幅提高成功率,若一次不成,可再试一次。\n木枯藤也会哺及自身,突破后可全面提升自身能力.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_MuEssence"/>
+						</ItemCost>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.5</SuccessChange>
+						<FailedChangeAdd>1</FailedChangeAdd>
+						<AddModifier>M1_10_1</AddModifier>
+					</Neck>
+					
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>仙种</DisplayName>
+						<Desc>大桃树玉叶轻颤,缕缕仙灵气自其上垂落.\n自绝地天通后,仙灵气在人间早已灭绝,没想到还有重现之日.\n将其凝聚成仙道之源,炼化入小世界本源中,可带动整个丹田小世界进化.[color=#D06508]\n凝练仙道之源极为困难,须有通天彻地之能方可实现,道行越低,越难成功。\n一旦凝结成功,妙用无穷,将大幅提高自身能力.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>DH_1_1_1</SuccessChange>
+						<FailedChangeAdd>DH_1_1_1</FailedChangeAdd>
+						<AddModifier>M1_10_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage7" Level="12">
+				<DisplayName>神木</DisplayName>
+				<Desc>大桃树产出的仙灵气日益增多,桃源中仙气迷蒙,更有几条仙灵气液化之河于小世界中流淌.整个小世界都在仙灵气下不断进化,愈来愈像传说中的仙界.但冥冥之中却似有斥力传来,此方世界应是无法存于人间.</Desc>
+				<Value>4000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>人仙</DisplayName>
+						<Desc>丹田小世界已脱离凡世范畴,几与仙界无异.自身更是可以操控无穷仙灵力,拥有不世神通.\n但凡界的斥力也愈加明显,是时候飞升仙界了.[color=#D06508]\n迎战雷劫,一旦成功,便可踏入人仙之境,随时可飞升成仙。[/color]</Desc>
+						<ThunderValue>600000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>M1_12_1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+		</Stages>
+	</Gong>
+</List></Gongs>

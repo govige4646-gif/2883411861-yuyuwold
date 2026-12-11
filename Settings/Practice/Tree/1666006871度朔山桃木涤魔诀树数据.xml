@@ -1,0 +1,355 @@
+<SkillTree><List>
+	<Node Name="M1_3" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666004034插柳成央</Esoterica>
+		<DisplayName>插柳成央</DisplayName>
+		<Level>God</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_5" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_PlantGrowUp_1</Esoterica>
+		<DisplayName>御木成林</DisplayName>
+		<Level>Qi</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_6" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_AbsorbLing_Aoe_1</Esoterica>
+		<DisplayName>地灵养息</DisplayName>
+		<Level>Dan1</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_7" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_SoulCrystalLingPowerUp</Esoterica>
+		<DisplayName>灵淬之法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_8" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_Healing_Perception_1</Esoterica>
+		<DisplayName>开天眼术</DisplayName>
+		<Level>God</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_11" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_FengshuiItemOpen</Esoterica>
+		<DisplayName>风水鉴定</DisplayName>
+		<Level>Dan1</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_12" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_AbsorbLing_Thing_1</Esoterica>
+		<DisplayName>托体同山</DisplayName>
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_13" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666003967神木代肢</Esoterica>
+		<DisplayName>神木代肢</DisplayName>
+		<Level>God</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_17" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_PrayForMiasma</Esoterica>
+		<DisplayName>毒瘴召来</DisplayName>
+		<Level>Dan2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_18" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666004328嫁接神术</Esoterica>
+		<DisplayName>嫁接神术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_23" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666004202木乙真胎</Esoterica>
+		<DisplayName>木乙真胎</DisplayName>
+		<Level>God</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_25" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666006848度朔秘辛</Esoterica>
+		<DisplayName>度朔秘辛</DisplayName>
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_29" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1665999079万古长青</Esoterica>
+		<DisplayName>万古长青</DisplayName>
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_32" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666005460二玄心法</Esoterica>
+		<DisplayName>二玄心法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_33" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666002906剑灵化身1</Esoterica>
+		<DisplayName>心意剑合</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Tree_M1_XXZ" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Magic_AbsorbLing_Item_1</Esoterica>
+		<DisplayName>涤灵之术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_37" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666005607神木辟邪</Esoterica>
+		<DisplayName>神木辟邪</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_38" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666003089度朔剑术</Esoterica>
+		<DisplayName>度朔剑术</DisplayName>
+		<Level>God</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>M1_37_1</li>
+		</Layers>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_37_1" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能M1_37_1</Esoterica>
+		<DisplayName>度朔秘法</DisplayName>
+	</Node>
+
+	<Node Name="M1_41" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>Esoterica_M1_MXST</Esoterica>
+		<DisplayName>弥想神通</DisplayName>
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_42" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666005210白水长生</Esoterica>
+		<DisplayName>白水长生</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_43" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>M1_GOD_10无上仙胎</Esoterica>
+		<DisplayName>无上仙胎</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>M1_38_1</li>
+		</Layers>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_38_1" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能M1_38_1</Esoterica>
+		<DisplayName>无上仙胎</DisplayName>
+	</Node>
+	
+	<Node Name="M1_45" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666006601吐浊纳清</Esoterica>
+		<DisplayName>吐浊纳清</DisplayName>
+		<Level>Qi</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_46" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666006215太清醒目</Esoterica>
+		<DisplayName>太清醒目</DisplayName>
+		<Level>Dan1</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_47" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666004951道法自然</Esoterica>
+		<DisplayName>道法自然</DisplayName>
+		<Level>Dan2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_48" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666002352仙源道种</Esoterica>
+		<DisplayName>仙源道种</DisplayName>
+		<Level>God</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_56" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>FightSkillEsoterica_Gong4_3</Esoterica>
+		<DisplayName>小回春术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="M1_57" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>M1_技能_BMJJ</Esoterica>
+		<DisplayName>百蔓交结</DisplayName>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="M1_58" Gong="功法1666006869度朔山桃木涤魔诀">
+		<Esoterica>技能1666003752枯木逢春</Esoterica>
+		<DisplayName>枯木逢春</DisplayName>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+</List></SkillTree>

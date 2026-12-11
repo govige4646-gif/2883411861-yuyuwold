@@ -1,0 +1,35 @@
+<ModifierDefs><List>
+
+	<Modifier Name="J1_狮子吼" Type="Normal">
+		<DisplayName>吼</DisplayName>
+		<Desc>短时间内-30%护盾强度和秘体坚韧。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>25</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+		    <li Name="NpcFight_ShieldConversionRateAddP" BAddP="-0.3"/>
+			<li Name="BodyPractice_SuperPartAddp_DefPower" BAddP="-0.3"/>
+		</Properties>
+		<EffectBind>			
+			<li Path="Effect/System/Concealment"/>
+		</EffectBind>
+	</Modifier>
+	
+	<Modifier Name="JNXG_M1_BMJJ" Type="Normal">
+		<DisplayName>蔓</DisplayName>
+		<Desc>从根本上-90%移动速度和法宝飞行速度。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>20</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+		    <li Name="MoveSpeed" BAddP="-0.9"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="-0.9"/>
+		</Properties>
+		<EffectBind>			
+			<li Path="Effect/System/Concealment"/>
+		</EffectBind>
+	</Modifier>
+	
+</List></ModifierDefs>

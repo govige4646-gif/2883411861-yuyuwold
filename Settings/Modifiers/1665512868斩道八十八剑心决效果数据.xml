@@ -1,0 +1,240 @@
+<ModifierDefs><List>
+
+	<Modifier Name="效果1665510198怒狮恶相" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,-2,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="5"/>
+		<Skills>
+		    <li Name="Fight" LevelOver="20"/>
+		</Skills>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="效果1665511107狮子吼" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="8"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1665509539百锻真骨" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0.5,0,0,0</BaseFive>
+		<Properties>
+			<li Name="MaxAge" AddV="-10"/>
+            <li Name="NpcFight_FabaoPowerAddP" AddP="1.4"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="效果1665509539百锻真骨_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0.5,0,0,0</BaseFive>
+		<Properties>
+			<li Name="MaxAge" AddV="-20"/>
+            <li Name="NpcFight_FabaoPowerAddP" BAddP="0.25"/>
+		</Properties>
+	</Modifier> 
+	
+		<Modifier Name="效果1665509539百锻真骨_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,0,0,0</BaseFive>
+		<Properties>
+			<li Name="MaxAge" AddV="-40"/>
+		</Properties>
+		<Skills>
+			<li Name="Fabao" LevelOver="5"/>
+		</Skills>
+	</Modifier> 
+
+	<Modifier Name="效果1665510500大凶血气" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,1,0,0,0</BaseFive>
+		<Properties>
+        <li Name="AgeCostSpeed" AddP="10"/>
+        <li Name="FatigueConsumeConstant" BAddP="-1"/>
+		<li Name="NpcFight_FabaoPowerAddP" AddP="1"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1665511234金钟神术" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRate" AddP="0.3"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1665511941逆天改命" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+		    <li Name="NpcFight_FabaoPowerAddP" AddP="20"/>
+			<li Name="MaxAge" AddV="2000"/>
+　　　　　　<li Name="GodPenaltyAddV" AddV="50"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1665510351八十八剑" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1"/>
+　　　　　　<li Name="NpcFight_FabaoMaxLingAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="0.5"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="0.5"/>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="0.5"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1665511396真雷炼剑" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,0</BaseFive>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="20"/>
+			<li Name="PainTolerance" AddV="10"/>
+		</Properties>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1665510036祭剑术" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.2"/>
+　　　　　　<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.2"/>
+　　　　　　<li Name="NpcFight_FabaoTurnSpeedAddP" BAddP="0.2"/>
+			<li Name="PainTolerance" AddV="0.5"/>
+		</Properties>
+		<Damages>
+			<li Part="TheWholeBody" Damage="XinXueJiJian" Value="1"/>
+		</Damages>
+	</Modifier> 
+
+
+
+	<Modifier Name="效果1665511554狮王斩道剑" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="15"/>
+　　　　　　<li Name="NpcFight_FabaoLingRecoverAddP" AddP="15"/>
+　　　　　　<li Name="NpcFight_FabaoMaxLingAddP" AddP="15"/>
+
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="效果狮王斩道剑J1_SWZDJ_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="20"/>
+　　　　　　<li Name="NpcFight_FabaoNum" AddV="1"/>
+　　　　　　
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="效果1665510673狮狩斩" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="6"/>
+　　　　　　<li Name="NpcFight_FabaoRepelDistanceAddV" AddP="6"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="XG_J1_Dan2_7" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="12.5"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="XG_J1_Dan2_7_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+　　　　　　<li Name="NpcFight_FabaoLingRecoverK" AddP="0.5"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="XG_J1_Dan2_9" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddP="10"/>
+		</Properties>
+	</Modifier> 
+
+
+</List></ModifierDefs>

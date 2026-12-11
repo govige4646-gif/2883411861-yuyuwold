@@ -1,0 +1,57 @@
+<Magics><List>
+	<Magic Name="ClosedDoor_J1">
+		<DisplayName>劫炼术</DisplayName>
+		<Desc>一种十分霸道的修炼之术。
+相对于入定：-75％精元消耗
+相对于入定：+125％修炼速度
+相对于入定：+100％寿元消耗速度
+每次使用都会立即燃烧20年寿元。</Desc>
+		<Icon>res\Sprs\ui\icon_ruding01</Icon>
+		<Param1>9</Param1><!--修炼速度加成-->
+		<Param2>0.002</Param2><!--寿命消耗/秒-->
+		<Param3>1</Param3><!--精元消耗倍率-->
+		<CostLing>0</CostLing>
+		<CostAge>20</CostAge>
+		<Penalty>0</Penalty>
+		<ScoreBase>0</ScoreBase>
+		<ScoreGood>0</ScoreGood>
+		<ScoreBad>0</ScoreBad>
+		<CMD>ClosedDoor</CMD>
+		<SelectType>CloseDoor</SelectType>
+	</Magic>
+	
+	<Magic Name="M1_CLCY">
+		<DisplayName>插柳成央</DisplayName>
+		<Desc>从自己的丹田小世界中斩下一截大桃树断枝。</Desc>
+		<Icon>res\Sprs\ui\icon_ruding01</Icon>
+		<Kind>None</Kind>
+		<Param1>5</Param1>
+		<CostLing>0</CostLing>
+		<Penalty>0</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>SQJuBao</ClassName>
+	</Magic>
+	
+	<Magic Name="Magic_M1_SMDZ">
+		<DisplayName>桃木代肢</DisplayName>
+		<Desc>以桃木代替目标损失的躯体,使其重获健康,并略微提高其灵气回复速度。</Desc>
+		<Icon>res\Sprs\ui\icon_zaizao01</Icon>
+		<Kind>Good</Kind>
+		<TargetMood>BuildBody</TargetMood>
+		<CastFavour>ThankTreat</CastFavour>
+		<Param1>50</Param1><!--施法时间-->
+		<CostLing>0</CostLing>
+		<Penalty>0</Penalty>
+		<CMD>BuildBody</CMD>
+		<SelectType>Npc</SelectType>
+	</Magic>
+	
+	<Magic Name="Magic_M1_JJSS">
+		<DisplayName>嫁接神术</DisplayName>
+		<Desc>夺舍一个目标且不会增加天谴,但会损失些许苦修。</Desc>
+		<Icon>res\Sprs\ui\icon_yangshen01</Icon>
+		<Penalty>0</Penalty>
+		<CMD>RobBodyHigh</CMD>
+	    <SelectType>RobBodyHigh</SelectType>
+	</Magic>
+</List></Magics>

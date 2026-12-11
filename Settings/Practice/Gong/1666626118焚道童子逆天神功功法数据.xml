@@ -1,0 +1,164 @@
+<Gongs><List>
+	<Gong Name="功法1666626116焚道童子逆天神功"> 
+		<DisplayName>焚道童子逆天神功</DisplayName>
+		<Desc>   源自南荒一小派"拜火教"的金丹之法,原名焚鼎灼念法.
+   此法可结道鼎,燃心火,焚鼎灼念,以获伟力.但会导致肝火旺盛,心境不稳.且此法仅是金丹之法,难登仙途.
+   后该派走出一奇人,自称焚道童子.其性情乖戾无常,却有惊人神通与不世大才,曾与昆仑法会力压群雄,一鸣惊人.
+   然焚道童子毕竟源自小派,其功法先天不足,金丹也仅成五品,自此已至瓶颈,再难有寸进.
+   为弥补此缺陷,焚道童子开创一奇术并将其合入功法中,可在金丹期重新结丹,开拓前路.
+   此奇术可谓开天辟地第一例,绝无仅有,焚道童子也因此被称为古往今来第一怪才.其亦借此一路高歌,并续写功法后章,使焚鼎灼念法可通仙道.
+   最后焚道童子飞升之际,留下此道统传承,并将其重新命名为焚道童子逆天神功.
+   修仙界一致认为,此名纯属焚道童子的恶趣味.但还是流传了下来.
+   不过据得到其传承之人所说,其留下的功法中还隐藏了许多暗坑,稍不注意就要吃个哑巴亏.虽说这些暗坑大都只是恶作剧而已,但也足以让其传人叫苦不迭了.</Desc>
+		<SelectDesc>1.此法火气过盛,会导致心境不稳.
+2.功法前期有缺陷,灵气不足,只能结低劣金丹.
+3.结丹后,能以金丹期修为再次结丹,从而大幅提高金丹品质.
+4.神通收录不多,且不通炼器.
+5.擅长攻击术法,且因有控火之术,在炼丹上也有优势.
+6.初期突破简单,但难度会随境界逐渐提高.
+7.功法中存有焚道童子留下的暗坑,需要自行甄别
+是否选择此功法?</SelectDesc>
+		<FiveBaseNeed>5,3,-1,6,7</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Huo</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Hide>-1</Hide>
+		<Stages>
+
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>五内蕴火</DisplayName>
+				<Desc>腹腔中洋溢道火之息,激发出人体潜能.</Desc>
+				<Value>1200</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>灼</DisplayName>
+						<Desc>吸纳天地间火气,提高内脏温度,逼出体内潜能.\n此举容易损伤自身,需要搭配调养丹药方可尝试.[color=#D06508]\n突破时要服用小还丹.\n灼内之术虽可全面提高自身能力,但肝火旺盛,会影响情绪.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<ItemCost>
+							<Item name="Item_SmallCycle"/>
+						</ItemCost>
+						<SuccessChange>0.94</SuccessChange>
+						<AddModifier>Base_M1_3_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>鼎</DisplayName>
+						<Desc>与丹田上方结一尊道鼎,将灵气液化其中,可容纳额外的灵气.\n然而这些液化灵气取用困难,会降低灵气利用效率.[color=#D06508]\n突破后将习得功法技能:丹田道鼎.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.8</SuccessChange>
+						<Esoterocas>
+							<li>Esotericas_H1_5</li>
+						</Esoterocas>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>焚鼎灼念</DisplayName>
+				<Desc>道鼎悬浮丹田上方,心火于其下燃烧,促使鼎中灵液蒸发.</Desc>
+				<Value>6000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>燃</DisplayName>
+						<Desc>点燃心火,以焚道鼎,促使鼎液蒸发,可提高灵气运用效率.\n但此举容易损伤自身,需要搭配调养丹药方可尝试.[color=#D06508]\n焚鼎煮液,可移除丹田道鼎的副作用,但心火灼念,会降低心境.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<ItemCost>
+							<Item name="Item_Dan_WuLingSan"/>
+						</ItemCost>
+						<SuccessChange>0.66</SuccessChange>
+						<AddModifier>Base_M1_6_1</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>丹</DisplayName>
+						<Desc>将道鼎倾覆,使鼎中灵液垂落,与自身灵气混合,凝结成丹.[color=#D06508]\n此为焚鼎灼念法中所记载的结丹之法.然焚道童子已量身定做了一套奇术,将在金丹期时熔丹重结,因此此次结丹不必过于看重.[/color]</Desc>
+						<AddModifier>Base_M1_6_2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>丹鼎成道</DisplayName>
+				<Desc>丹田中热浪滚滚,金丹与道鼎共存其中,两相辉映,共生妙力.</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.55" Kind="Gold">
+						<DisplayName>铸</DisplayName>
+						<Desc>焚道童子所创奇术.\n以心火将金丹融化,随后重新灌注灵气,再次为金丹塑形.[color=#D06508]\n此瓶颈将二次结丹.\n首次结丹效果将作废,替换为新的金丹.[/color]</Desc>
+					</Neck>
+
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>蜕</DisplayName>
+						<Desc>焚道童子所创之法.\n以文火炽烤金丹,使其干枯开裂.后将浑身火气自裂缝中注入,尝试孕育灼火元神.\n此举十分危险,需搭配调养丹药方可尝试.[color=#D06508]\n失败会永久损伤自身气海.\n丹腹中火气强烈,会降低心境.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<ItemCost>
+							<Item name="Item_Dan_WuLingSan"/>
+						</ItemCost>
+						<SuccessChange>0.52</SuccessChange>
+						<AddModifier>Base_M1_9_2</AddModifier>
+						<FailModifier>Base_M1_9_2B</FailModifier>
+					
+				</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>生</DisplayName>
+						<Desc>金丹龟裂破碎,露出其中一朦胧小人.\n小人浑身火红,周身洋溢着热浪,正是灼火元神.[color=#D06508]\n元神可大幅提高自身能力,而灼火元神对术法威力的提升尤为明显.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.38</SuccessChange>
+						<AddModifier>Base_M1_9_3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+			<Stage Name="Stage5" Level="12">
+				<DisplayName>举火焚天</DisplayName>
+				<Desc>体内烈焰翻腾,火舌于经脉中喷涌,宛有焚天之威.</Desc>
+				<Value>8000000</Value>
+				<Necks>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>拓</DisplayName>
+						<Desc>拓宽经脉,使脉中火舌随体内灵气周天游走,带来汹涌热浪.\n而灼火元神盘坐灵台中,宛若鲸吸,将周边火气皆吞入腹中,护佑识海清明.\n此举容易损伤自身,需要搭配调养丹药方可尝试.[color=#D06508]\n拓宽经脉,有利于灵气运转.[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_Dan_DredgeQi1"/>
+						</ItemCost>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.24</SuccessChange>
+						<AddModifier>Base_M1_12_1</AddModifier>
+					</Neck>
+					
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>焚</DisplayName>
+						<Desc>焚道童子所创之法.\n使灼火元神悬与识海上,精纯之净火自其体内迸发.点燃识海,将其化作一片火海.\n元神将自烈焰中重生,蜕变为真火仙胎,夺得仙人造化.[color=#D06508]\n此为破而后立之术,一旦失败将有性命之危,需有万全之把握方可尝试.\n元神蜕变,将有莫大好处.但识海燃烧,会使心境大幅受损.[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<Damages>
+							<li Part="Heart"  Name="Huo_HeartBurn" Rate="1"/>
+						</Damages>
+						<AddModifier>Base_M1_12_2</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="God">
+						<DisplayName>天</DisplayName>
+						<Desc>突破仙凡桎梏,化身人仙,随时可登天而去.</Desc>
+						<ThunderValue>600000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>Base_M1_12_3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+		</Stages>
+	</Gong>
+</List></Gongs>

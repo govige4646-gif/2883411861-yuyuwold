@@ -1,0 +1,30 @@
+<Places><List>
+	<Place Name="Place_DSS" Parent="Place_BirthPlace14">
+		<Location X="1550" Y="280"/>
+		<Scale>0.5</Scale>
+		<Icon>res/Sprs/map/map_yiji01</Icon>
+		<DisplayName>度朔山</DisplayName>
+		<UnLocked>0</UnLocked>
+		<Desc>沧海之中，有度朔之山，上有大桃木，其屈蟠三千里，其枝间东北曰鬼门，万鬼所出入也(仅可历练驻扎,进入地图未实装)。</Desc>
+		<!--<Links>
+			<li>Place_BirthPlace11</li>
+		</Links>-->
+		<Produce>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>20</Count>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>20</Count>
+				<Rate>0.3</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_PeachTreeDZ</ThingDef>
+				<Count>1</Count>
+				<Rate>0.02</Rate>
+			</li>
+		</Produce>
+	</Place>
+</List></Places>

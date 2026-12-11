@@ -1,0 +1,296 @@
+<SkillTree><List>
+
+	<Node Name="J1序列3" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>Magic_PrayForLightningStorm</Esoterica>
+		<DisplayName>雷暴术</DisplayName>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong10_d1" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>Magic_WanWuTongLing2</Esoterica>
+		<DisplayName>命火筑灵</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<!--<li>Gong10_c3</li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="J1序列11" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665510198怒狮恶相</Esoterica>
+		<DisplayName>怒狮恶相</DisplayName>
+		<Level>Dan1</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>GongJ1_a</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列12" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665511107狮子吼</Esoterica>
+		<DisplayName>狮子吼</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>J1序列21</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongJ1_a" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665509539百锻真骨</Esoterica>
+		<DisplayName>百锻真骨</DisplayName>
+		<Level>Qi</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>GongJ1_a_1</li>
+			<li>GongJ1_a_2</li>
+		</Layers>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="GongJ1_a_1" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665509539百锻真骨_1</Esoterica>
+		<DisplayName>百锻真骨（二）</DisplayName>
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="GongJ1_a_2" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665509539百锻真骨_2</Esoterica>
+		<DisplayName>百锻真骨（三）</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="J1序列18" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1_百劫斩道_JN</Esoterica>
+		<DisplayName>百劫斩道</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列21" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665510500大凶血气</Esoterica>
+		<DisplayName>大妖凶气</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>GongJ1_a</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列22" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665511234金钟神术</Esoterica>
+		<DisplayName>金钟神术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列29" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665511941逆天改命</Esoterica>
+		<DisplayName>斩天夺命</DisplayName>
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列36" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665510351八十八剑</Esoterica>
+		<DisplayName>八十八剑</DisplayName>
+		<Level>Dan1</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列37" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665511396真雷炼剑</Esoterica>
+		<DisplayName>无妄心诀</DisplayName>
+		<Level>God</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列40" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665510036祭剑术</Esoterica>
+		<DisplayName>吞剑术</DisplayName>
+		<Level>Qi</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="J1序列43" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665511554狮王斩道剑</Esoterica>
+		<DisplayName>狮王斩道剑</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>J1序列46</li>
+		</PreUnit>
+		<Layers>
+			<li>J1序列43_1</li>
+		</Layers>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="J1序列43_1" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>JN_SWZDJ_1</Esoterica>
+		<DisplayName>剑道大成</DisplayName>
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="J1序列46" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>J1665510673狮狩斩</Esoterica>
+		<DisplayName>狮狩斩</DisplayName>
+		<Level>Dan1</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="J1_Dan2_7" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>JN_J1_Dan2_7</Esoterica>
+		<DisplayName>煞剑（一）</DisplayName>
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Layers>
+			<li>J1_Dan2_7_1</li>
+		</Layers>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="J1_Dan2_7_1" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>JN_J1_Dan2_7_1</Esoterica>
+		<DisplayName>煞剑</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+		<Node Name="J1_Dan2_9" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>JN_J1_Dan2_9</Esoterica>
+		<DisplayName>狮王剑意</DisplayName>
+		<Level>Dan2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="J1序列47" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>Magic_ClosedDoor_1</Esoterica>
+		<DisplayName>入定之术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>GongJ1_ｂ_1</li>
+		</Layers>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="GongJ1_ｃ" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>妖念通感J</Esoterica>
+		<DisplayName>妖念通感</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="GongJ1_ｂ_1" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>劫炼术J1_ｂ_1</Esoterica>
+		<DisplayName>劫炼术</DisplayName>
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Tree_J1_XXZ" Gong="功法1665512866斩道八十八剑心决">
+		<Esoterica>Magic_AbsorbLing_Item_1</Esoterica>
+		<DisplayName>吸星掌</DisplayName>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+</List></SkillTree>

@@ -1,0 +1,60 @@
+<ThingDefs><List>
+<ThingDef Type="Item" Name="Item_Dan_HMD" Parent="DanBase">
+  <ThingName>火脉丹</ThingName>
+  <TexPath>res/Sprs/object/object_Wildfruit001</TexPath>
+  <Color>ff0000</Color>
+  <Desc>拜火教秘方,可在经脉中产生一缕净火之息,不仅能帮助修炼,对治疗和抵抗火焰伤害也有奇效。</Desc>
+  <Rate>5</Rate>
+  <Beauty>6</Beauty>
+  <ElementKind>None</ElementKind>
+  <Item Lable="Dan">
+    <Prices>
+      <TalkType>2</TalkType>
+      <BaseCount>10</BaseCount>
+      <li PriceTag="School">
+        <BuyPrice Value="5" />
+        <SalePrice Value="1" />
+      </li>
+      <li PriceTag="Trade">
+        <BuyPrice Value="10" />
+        <SalePrice Value="2" />
+      </li>
+      <li PriceTag="Auction">
+        <BuyPrice Value="100" />
+        <SalePrice Value="0" />
+      </li>
+    </Prices>
+    <FabaoSuffix>葫,芦,丹,罐,镇</FabaoSuffix>
+    <PhysicalLables>
+      <li>Gravel</li>
+      <li>Light1</li>
+    </PhysicalLables>
+    <Elixir>
+      <RecoveryLable>
+        <li>Huo</li>
+      </RecoveryLable>
+      <RecoveryValue>0.6</RecoveryValue>
+      <RecoveryDuration>2</RecoveryDuration>
+    </Elixir>
+    <BeMade>
+      <WorkToMake>200</WorkToMake>
+      <CostItems>
+        <Item name="Item_GanodermaLucidum" count="8" />
+      </CostItems>
+    </BeMade>
+    <DevourDatas>
+      <li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="1" />
+      <li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="0.5" />
+      <li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="0.25" />
+      <li Name="Item_BodyPractice_ShengMingLv1" Count="1" Rate="1" />
+      <li Name="Item_BodyPractice_ShengMingLv1" Count="1" Rate="0.5" />
+      <li Name="Item_BodyPractice_ShengMingLv1" Count="1" Rate="0.25" />
+    </DevourDatas>
+  </Item>
+  <Element>
+    <Kind>None</Kind>
+    <Value>0</Value>
+    <Radius>1</Radius>
+  </Element>
+</ThingDef>
+</List></ThingDefs>
